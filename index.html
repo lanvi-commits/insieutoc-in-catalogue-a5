@@ -1506,11 +1506,48 @@ table th, table td {
 #tinh-gia-a5 .ist-a5q-st{margin:10px 0 0; font-size:14px; line-height:1.5; color:var(--brand-text)}
 #tinh-gia-a5 .ist-a5q-st:empty{display:none}
 #tinh-gia-a5 .ist-a5q-st.is-err{color:var(--brand-err)}
+/* CHANGE #a5-compact: cột phải cao ngang cột ảnh (user 08/12 "cho nhỏ lại để cân bằng 2 cột").
+   Chỉ ≥850px = lúc Flatsome đặt ảnh | thông tin cạnh nhau; mobile xếp dọc nên giữ ô 46px dễ bấm. */
+@media (min-width:850px){
+  #tinh-gia-a5{gap:10px; margin:4px 0 12px}
+  #tinh-gia-a5 .ist-a5q-calc, #tinh-gia-a5 .ist-a5q-form{padding:12px 14px 14px}
+  #tinh-gia-a5 .ist-a5q-h{margin:0 0 8px; font-size:15px}
+  #tinh-gia-a5 .ist-a5q-grid{grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px 10px}
+  #tinh-gia-a5 .ist-a5q-calc .ist-a5q-f.is-wide{grid-column:span 2}
+  #tinh-gia-a5 .ist-a5q-form .ist-a5q-f.is-wide{grid-column:1 / -1}
+  #tinh-gia-a5 .ist-a5q-form .ist-a5q-f:nth-child(2){grid-column:span 2}  /* Tên | SĐT/Zalo (nhãn dài hơn) */
+  #tinh-gia-a5 label{margin:0 0 3px; font-size:12px}
+  #tinh-gia-a5 select, #tinh-gia-a5 input{height:40px; padding:0 10px; font-size:14px; border-radius:8px}
+  #tinh-gia-a5 textarea{min-height:56px; padding:8px 10px; font-size:14px; border-radius:8px}
+  #tinh-gia-a5 textarea{height:56px}
+  #tinh-gia-a5 .ist-a5q-out{margin:10px 0 0; padding:10px 14px}
+  #tinh-gia-a5 .ist-a5q-total{gap:2px 10px}
+  #tinh-gia-a5 .ist-a5q-total span{font-size:12px}
+  #tinh-gia-a5 .ist-a5q-total b{font-size:22px}
+  #tinh-gia-a5 .ist-a5q-total b.is-contact{font-size:18px}
+  #tinh-gia-a5 .ist-a5q-total small{font-size:13px}
+  #tinh-gia-a5 .ist-a5q-time{margin:2px 0 0; font-size:13px}
+  #tinh-gia-a5 .ist-a5q-note{margin:4px 0 0; font-size:12px}
+  #tinh-gia-a5 .ist-a5q-sum{margin:-2px 0 8px; font-size:12px}
+  #tinh-gia-a5 .ist-a5q-acts{grid-template-columns:minmax(0,1fr) 44px; gap:8px; margin:10px 0 0}
+  #tinh-gia-a5 .ist-a5q-btn{min-height:44px; font-size:15px; border-radius:10px}
+  #tinh-gia-a5 .ist-a5q-zalo{height:44px; border-radius:10px}
+  #tinh-gia-a5 .ist-a5q-zalo img{width:30px; height:30px}
+  #tinh-gia-a5 .ist-a5q-st{margin:8px 0 0; font-size:13px}
+}
 @media (max-width:549px){
   #tinh-gia-a5 .ist-a5q-calc, #tinh-gia-a5 .ist-a5q-form{padding:14px}
   #tinh-gia-a5 .ist-a5q-grid{gap:8px 10px}
   #tinh-gia-a5 .ist-a5q-total b{font-size:23px}
 }
+</style>
+<style id="ist-a5-top-css">
+#ist-a5-top > .col{padding-bottom:20px}
+#ist-a5-top .product-title{margin:0 0 10px}
+#ist-a5-lead{font-family:Montserrat,sans-serif; font-size:15px; line-height:1.65; color:#2B2B2B}
+#ist-a5-lead p{margin:0 0 8px}
+#ist-a5-lead p:last-child{margin-bottom:0}
+@media (max-width:849px){#ist-a5-top > .col{padding-bottom:14px} #ist-a5-lead{font-size:14px; line-height:1.6}}
 </style>
 </head>
 
@@ -1952,7 +1989,17 @@ sales.insieutoc@gmail.com
 <div class="product-container">
 	<div class="product-main">
         
-		<div class="row content-row mb-0">
+		<!-- CHANGE #a5-top: H1 + 3 đoạn mở đầu (từ tab Mô tả) thành hàng rộng hết khung trên ảnh | tính giá (user 08/12) -->
+<div class="row ist-a5-top" id="ist-a5-top"><div class="col large-12">
+<h1 class="product-title product_title entry-title hide-mb">
+	In Catalogue A5</h1>
+<div class="ist-a5-lead" id="ist-a5-lead">
+<p>In catalogue A5 là dịch vụ in ấn phẩm giới thiệu sản phẩm, dịch vụ với kích thước 14,8 × 21 cm (148 × 210 mm), nhỏ gọn, dễ cầm tay. Catalogue A5 phù hợp để phát tại sự kiện, hội chợ, đặt tại quầy tư vấn hoặc kèm theo sản phẩm, giúp khách hàng dễ dàng tham khảo thông tin.</p>
+<p>In Siêu Tốc nhận in catalogue A5 (dọc và ngang) cho doanh nghiệp vừa và nhỏ tại TP.HCM bằng công nghệ in offset và in kỹ thuật số, với giá từ 960.000đ cho 20 cuốn. Dịch vụ đáp ứng cả đơn hàng số lượng lớn lẫn nhu cầu in nhanh lấy liền, đồng thời tư vấn quy cách phù hợp với mục đích sử dụng.</p>
+<p>Bài viết dưới đây cung cấp bảng giá in catalogue A5, ưu điểm, các trường hợp sử dụng phổ biến và cách lựa chọn khổ dọc, khổ ngang. Đồng thời, bài viết cũng tư vấn quy cách in từ kích thước, số trang, chất liệu giấy, công nghệ in đến kiểu đóng gáy.</p>
+</div>
+</div></div>
+<div class="row content-row mb-0">
 			<div class="product-gallery large-6 col">
 			    				
 <div class="product-images relative mb-half has-hover woocommerce-product-gallery woocommerce-product-gallery--with-images woocommerce-product-gallery--columns-4 images" data-columns="4">
@@ -2029,11 +2076,6 @@ sales.insieutoc@gmail.com
 
 			<div class="product-info summary col-fit col entry-summary product-summary">
 				
-<h1 class="product-title product_title entry-title hide-mb">
-	In Catalogue A5</h1>
-
-
-
 <div id="gtv-rating">
 </div>
 <p class="price"></p> 				
@@ -2051,7 +2093,7 @@ sales.insieutoc@gmail.com
     <div class="ist-a5q-out" aria-live="polite">
       <p class="ist-a5q-total"><span>Thành tiền</span><b id="ist-a5-total">960.000đ</b><small id="ist-a5-unit">48.000đ / cuốn</small></p>
       <p class="ist-a5q-time" id="ist-a5-time">Thời gian in: <b>4 – 5 ngày (số lượng nhỏ: 1 – 2 ngày)</b></p>
-      <p class="ist-a5q-note" id="ist-a5-note">Giá tham khảo theo <a href="#h.pivrak57v6jz">bảng giá bên dưới</a> (A5 dọc, ghim lồng, bìa Couche 250gsm cán mờ, ruột Couche 150gsm), chưa gồm VAT và phí giao.</p>
+      <p class="ist-a5q-note" id="ist-a5-note">Giá tham khảo theo <a href="#h.pivrak57v6jz">bảng giá bên dưới</a>, chưa gồm VAT và phí giao.</p>
     </div>
   </div>
   <form class="ist-a5q-form" id="ist-a5q-form" novalidate aria-labelledby="ist-a5q-h2">
@@ -2127,10 +2169,7 @@ sales.insieutoc@gmail.com
 						<h2 class="entry-title" id="tab-description">Mô tả sản phẩm</h2>
 
 						<div itemprop="description">
-							<p>In catalogue A5 là dịch vụ in ấn phẩm giới thiệu sản phẩm, dịch vụ với kích thước 14,8 × 21 cm (148 × 210 mm), nhỏ gọn, dễ cầm tay. Catalogue A5 phù hợp để phát tại sự kiện, hội chợ, đặt tại quầy tư vấn hoặc kèm theo sản phẩm, giúp khách hàng dễ dàng tham khảo thông tin.</p>
-<p>In Siêu Tốc nhận in catalogue A5 (dọc và ngang) cho doanh nghiệp vừa và nhỏ tại TP.HCM bằng công nghệ in offset và in kỹ thuật số, với giá từ 960.000đ cho 20 cuốn. Dịch vụ đáp ứng cả đơn hàng số lượng lớn lẫn nhu cầu in nhanh lấy liền, đồng thời tư vấn quy cách phù hợp với mục đích sử dụng.</p>
-<p>Bài viết dưới đây cung cấp bảng giá in catalogue A5, ưu điểm, các trường hợp sử dụng phổ biến và cách lựa chọn khổ dọc, khổ ngang. Đồng thời, bài viết cũng tư vấn quy cách in từ kích thước, số trang, chất liệu giấy, công nghệ in đến kiểu đóng gáy.</p>
-<figure id="attachment_35298" aria-describedby="caption-attachment-35298" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="wp-image-35298 size-full" style="display: block; width: 100%; height: auto; margin: 0; aspect-ratio: 800/533; object-fit: cover; object-position: center;" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Catalogue du lịch mở trang với ảnh phong cảnh và biển" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia.webp 800w, wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia-768x576.webp 768w, wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia-510x383.webp 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia.webp" /><noscript><img decoding="async" class="wp-image-35298 size-full" style="display: block; width: 100%; height: auto; margin: 0; aspect-ratio: 800/533; object-fit: cover; object-position: center;" src="wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia.webp" alt="Catalogue du lịch mở trang với ảnh phong cảnh và biển" width="800" height="600" srcset="wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia.webp 800w, wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia-768x576.webp 768w, wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia-510x383.webp 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-35298" class="wp-caption-text">Catalogue du lịch ưu tiên hình ảnh, nên cần chốt khổ dọc hay khổ ngang trước khi thiết kế.</figcaption></figure>
+							<figure id="attachment_35298" aria-describedby="caption-attachment-35298" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="wp-image-35298 size-full" style="display: block; width: 100%; height: auto; margin: 0; aspect-ratio: 800/533; object-fit: cover; object-position: center;" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Catalogue du lịch mở trang với ảnh phong cảnh và biển" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia.webp 800w, wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia-768x576.webp 768w, wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia-510x383.webp 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia.webp" /><noscript><img decoding="async" class="wp-image-35298 size-full" style="display: block; width: 100%; height: auto; margin: 0; aspect-ratio: 800/533; object-fit: cover; object-position: center;" src="wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia.webp" alt="Catalogue du lịch mở trang với ảnh phong cảnh và biển" width="800" height="600" srcset="wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia.webp 800w, wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia-768x576.webp 768w, wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia-510x383.webp 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-35298" class="wp-caption-text">Catalogue du lịch ưu tiên hình ảnh, nên cần chốt khổ dọc hay khổ ngang trước khi thiết kế.</figcaption></figure>
 <h2 id="h.p6ok8raboqh4"><strong>Catalogue A5 là gì?</strong></h2>
 <p><strong>Catalogue A5 là ấn phẩm giới thiệu sản phẩm hoặc dịch vụ dạng cuốn nhỏ gọn với kích thước tiêu chuẩn khi gập là 14,8 × 21 cm (hoặc 14,5 × 20,5 cm tùy xưởng in), bằng đúng một nửa khổ A4.</strong> Catalogue có thể được trình bày theo chiều dọc hoặc ngang, sử dụng bìa và ruột riêng, đồng thời đóng ghim, keo gáy hoặc lò xo tùy số trang và mục đích sử dụng. Catalogue A5 là một khổ phổ biến trong dịch vụ <a href="https://insieutoc.vn/in-catalogue/"><strong>in catalogue</strong></a> tại In Siêu Tốc, bên cạnh A4 và các khổ riêng theo yêu cầu.</p>
 <p>Đặc điểm của catalogue A5 là dễ cầm, dễ mang theo và phù hợp với lượng nội dung vừa phải. Do diện tích trang nhỏ hơn A4, bố cục cần chọn lọc hình ảnh, rút gọn nội dung và giữ cỡ chữ dễ đọc. File thiết kế cũng phải có phần tràn lề ngoài đường xén và vùng an toàn cho chữ, logo theo thông số được xưởng xác nhận trước khi sản xuất.</p>
@@ -3006,11 +3045,11 @@ if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_c
     var tot=$('ist-a5-total'),unit=$('ist-a5-unit'),note=$('ist-a5-note');
     if(other.length){
       tot.textContent='Liên hệ báo giá'; tot.className='is-contact'; unit.textContent='';
-      note.textContent='Bảng giá chỉ có cho A5 dọc, ghim lồng, bìa Couche 250gsm cán mờ, ruột Couche 150gsm. Cấu hình có '+other.join(', ')+' — gửi yêu cầu bên dưới để được báo giá.';
+      note.textContent='Bảng giá chỉ có cho A5 dọc, ghim lồng, giấy C250/C150. Cấu hình có '+other.join(', ')+' — gửi yêu cầu bên dưới để được báo giá.';
     } else {
       var t=price[P.value][Q.value], u=t/Q.value;
       tot.textContent=vnd(t); tot.className=''; unit.textContent=(u%1?'≈ ':'')+vnd(u)+' / cuốn';
-      note.innerHTML='Giá tham khảo theo <a href="#h.pivrak57v6jz">bảng giá bên dưới</a> (A5 dọc, ghim lồng, bìa Couche 250gsm cán mờ, ruột Couche 150gsm), chưa gồm VAT và phí giao.';
+      note.innerHTML='Giá tham khảo theo <a href="#h.pivrak57v6jz">bảng giá bên dưới</a>, chưa gồm VAT và phí giao.';
     }
     $('ist-a5-time').hidden=other.length>0;  // thời gian in trong bảng chỉ đúng cho cấu hình của bảng
     $('ist-a5-qx-f').hidden=Q.value!=='khac';
