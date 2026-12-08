@@ -1559,6 +1559,26 @@ table th, table td {
 #ist-a5-lead p:last-child{margin-bottom:0}
 @media (max-width:849px){#ist-a5-top > .col{padding-bottom:14px} #ist-a5-lead{font-size:14px; line-height:1.6}}
 </style>
+<style id="ist-usp-css">
+/* CHANGE #a5-usp: tooltip neo theo cả ô (rê chuột vào ô là mở), nút ⓘ góc trên-phải cho bàn phím / chạm */
+.single-product .row__usp .intro-box{position:relative; cursor:help}
+/* lớp phủ cả ô, nằm ngoài luồng flex của .icon-box (nằm trong luồng thì gap 8px làm chữ "CHẤT LƯỢNG" gãy dòng) */
+.ist-usp-tip{position:absolute; inset:0; pointer-events:none}
+/* ⓘ = chấm tròn gắn trên góc viền ô: không chiếm chỗ chữ (ô chỉ rộng ~138px ở 1366) */
+.ist-usp-tip button{position:absolute; top:-8px; right:-8px; display:inline-flex; align-items:center; justify-content:center; width:20px; height:20px; min-height:0; margin:0; padding:0;
+  border:1px solid #D9E2EC; border-radius:50%; background:#FFFFFF; box-shadow:none; color:#7B8794; cursor:help; pointer-events:auto}
+.ist-usp-tip button svg{width:14px; height:14px}
+.single-product .row__usp .intro-box:hover .ist-usp-tip button{border-color:#1673DD; color:#1673DD}
+.ist-usp-tip button:focus-visible{outline:2px solid #1673DD; outline-offset:1px}
+.ist-usp-tip [role=tooltip]{position:absolute; bottom:calc(100% + 8px); left:50%; transform:translateX(calc(-50% + var(--tip-dx, 0px))); width:270px; max-width:calc(100vw - 16px);
+  padding:10px 12px; border-radius:10px; background:#111111; color:#FFFFFF; font:400 13px/1.5 Montserrat,sans-serif; text-align:left; text-transform:none;
+  opacity:0; visibility:hidden; pointer-events:none; z-index:30; transition:opacity .15s ease-out}
+.ist-usp-tip [role=tooltip]::after{content:""; position:absolute; top:100%; left:calc(50% - var(--tip-dx, 0px)); margin-left:-6px; border:6px solid transparent; border-top-color:#111111}
+.single-product .row__usp .intro-box:hover [role=tooltip], .ist-usp-tip button:focus-visible + [role=tooltip], .intro-box.is-open [role=tooltip]{opacity:1; visibility:visible}
+@media (prefers-reduced-motion:reduce){.ist-usp-tip [role=tooltip]{transition:none}}
+/* nhãn mới 2 dòng làm ô cao thêm ~17px -> bớt đệm dải (theme 24px) để cột ảnh vẫn cân cột tính giá ở desktop */
+@media (min-width:1200px){.single-product .row__usp{padding-top:16px; padding-bottom:16px}}
+</style>
 </head>
 
 <body class="wp-singular product-template-default single single-product postid-23998 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce woocommerce-page woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -2058,28 +2078,29 @@ sales.insieutoc@gmail.com
 				<a>
 					<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20247%20296'%3E%3C/svg%3E" alt="Catalogue du lịch mở trang với ảnh phong cảnh và biển" width="247" height="296" class="attachment-woocommerce_thumbnail" data-lazy-src="wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia-247x296.webp" /><noscript><img src="wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia-247x296.webp" alt="Catalogue du lịch mở trang với ảnh phong cảnh và biển" width="247" height="296" class="attachment-woocommerce_thumbnail" /></noscript>				</a>
 			</div><div class="col"><a><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20247%20296'%3E%3C/svg%3E" alt="" width="247" height="296"  class="attachment-woocommerce_thumbnail" data-lazy-src="wp-content/uploads/2023/05/in-catalogue-hcm-247x296.jpg" /><noscript><img src="wp-content/uploads/2023/05/in-catalogue-hcm-247x296.jpg" alt="" width="247" height="296"  class="attachment-woocommerce_thumbnail" /></noscript></a></div><div class="col"><a><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20247%20296'%3E%3C/svg%3E" alt="" width="247" height="296"  class="attachment-woocommerce_thumbnail" data-lazy-src="wp-content/uploads/2023/05/in-catalogue-gia-re-hcm-247x296.jpg" /><noscript><img src="wp-content/uploads/2023/05/in-catalogue-gia-re-hcm-247x296.jpg" alt="" width="247" height="296"  class="attachment-woocommerce_thumbnail" /></noscript></a></div><div class="col"><a><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20247%20296'%3E%3C/svg%3E" alt="" width="247" height="296"  class="attachment-woocommerce_thumbnail" data-lazy-src="wp-content/uploads/2020/10/lam-catalogue-don-gian-247x296.jpg" /><noscript><img src="wp-content/uploads/2020/10/lam-catalogue-don-gian-247x296.jpg" alt="" width="247" height="296"  class="attachment-woocommerce_thumbnail" /></noscript></a></div><div class="col"><a><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20247%20296'%3E%3C/svg%3E" alt="" width="247" height="296"  class="attachment-woocommerce_thumbnail" data-lazy-src="wp-content/uploads/2020/10/cong-ty-thiet-ke-catalogue-247x296.jpg" /><noscript><img src="wp-content/uploads/2020/10/cong-ty-thiet-ke-catalogue-247x296.jpg" alt="" width="247" height="296"  class="attachment-woocommerce_thumbnail" /></noscript></a></div><div class="col"><a><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20247%20296'%3E%3C/svg%3E" alt="" width="247" height="296"  class="attachment-woocommerce_thumbnail" data-lazy-src="wp-content/uploads/2020/10/mau-catalogue-du-lich-1-247x296.jpg" /><noscript><img src="wp-content/uploads/2020/10/mau-catalogue-du-lich-1-247x296.jpg" alt="" width="247" height="296"  class="attachment-woocommerce_thumbnail" /></noscript></a></div><div class="col"><a><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20247%20296'%3E%3C/svg%3E" alt="" width="247" height="296"  class="attachment-woocommerce_thumbnail" data-lazy-src="wp-content/uploads/2020/10/thiet-ke-catalogue-247x296.jpg" /><noscript><img src="wp-content/uploads/2020/10/thiet-ke-catalogue-247x296.jpg" alt="" width="247" height="296"  class="attachment-woocommerce_thumbnail" /></noscript></a></div>	</div>
-					<div class="row row__usp">
+					<!-- CHANGE #a5-usp: sửa "In mẫu miễn phí" + "Giao hàng miễn phí" theo trang/chính sách, thêm tooltip 4 ô (user 08/12) -->
+<div class="row row__usp">
 				    <div class="icon-box intro-box">
 				        <div class="icon-box-img"><i style="color: #079fe0;" class="far fa-check-circle fa-2x"></i></div>
-				        <p class="icon-box-content"><strong>Chất lượng</strong><br> vượt trội</p>
+				        <p class="icon-box-content"><strong>Chất lượng</strong><br> vượt trội</p><span class="ist-usp-tip"><button type="button" aria-label="Chi tiết: Chất lượng vượt trội" aria-describedby="ist-usp-tip-1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5M12 7.6v.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><span role="tooltip" id="ist-usp-tip-1">Công nghệ in hiện đại giúp màu sắc chuẩn xác, sắc nét, không lem mực. In Siêu Tốc tư vấn định lượng giấy phù hợp để catalogue không bị cong vênh hay gãy gập trong quá trình sử dụng.</span></span>
 				    </div>
 				    <div class="icon-box intro-box">
 				        <div class="icon-box-img">
 				        	<i style="color: #079fe0;" class="fa fa-money-bill-alt fa-2x"></i>
 				        </div>
-				        <p class="icon-box-content"><strong>Chi phí</strong><br> cạnh tranh</p>
+				        <p class="icon-box-content"><strong>Chi phí</strong><br> cạnh tranh</p><span class="ist-usp-tip"><button type="button" aria-label="Chi tiết: Chi phí cạnh tranh" aria-describedby="ist-usp-tip-2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5M12 7.6v.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><span role="tooltip" id="ist-usp-tip-2">Cam kết giá in cạnh tranh, không phát sinh chi phí ẩn. Giá từ 960.000đ cho 20 cuốn; bảng giá tham khảo chưa gồm VAT, chi phí thiết kế và phí giao hàng.</span></span>
 				    </div>
 				    <div class="icon-box intro-box">
 				        <div class="icon-box-img">
 				        	<i style="color: #079fe0;" class="fa fa-print fa-2x"></i>
 				        </div>
-				        <p class="icon-box-content"><strong>In mẫu</strong><br> miễn phí</p>
+				        <p class="icon-box-content"><strong>In thử</strong><br> 1 cuốn trước&nbsp;khi&nbsp;in</p><span class="ist-usp-tip"><button type="button" aria-label="Chi tiết: In thử 1 cuốn trước khi in" aria-describedby="ist-usp-tip-3"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5M12 7.6v.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><span role="tooltip" id="ist-usp-tip-3">Khách hàng có thể yêu cầu in thử một cuốn để kiểm tra bố cục, thứ tự trang, hình ảnh, màu sắc, chất liệu giấy và cách gia công trước khi sản xuất hàng loạt.</span></span>
 				    </div>
 				    <div class="icon-box intro-box">
 				        <div class="icon-box-img">
 				        	<i style="color: #079fe0;" class="fa fa-truck fa-2x"></i>
 				        </div>
-				        <p class="icon-box-content"><strong>Giao hàng</strong><br> miễn phí</p>
+				        <p class="icon-box-content"><strong>Giao hàng</strong><br> miễn phí từ 2&nbsp;triệu</p><span class="ist-usp-tip"><button type="button" aria-label="Chi tiết: Giao hàng miễn phí từ 2 triệu" aria-describedby="ist-usp-tip-4"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5M12 7.6v.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><span role="tooltip" id="ist-usp-tip-4">Miễn phí giao tận nơi tại TP.HCM: Tân Phú cho đơn trên 300.000đ; nội thành và cận nội thành cho đơn từ 2 triệu; huyện ngoại thành cho đơn trên 5 triệu. Đi tỉnh: miễn phí giao ra chành xe cho đơn trên 2 triệu, cước nhà xe khách thanh toán.</span></span>
 				    </div>
             	</div>
 			</div>
@@ -3079,6 +3100,24 @@ if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_c
     if(miss.length){ st.className='ist-a5q-st is-err'; st.textContent='Vui lòng điền '+miss.join(', ')+'.'; f.querySelector('[aria-invalid=true]').focus(); return; }
     st.className='ist-a5q-st'; st.textContent='Bản demo: form chưa nối máy chủ nên chưa gửi đi. Gọi 0903 79 68 29 hoặc Chat Zalo để nhận báo giá ngay.';
   });
+})();
+</script>
+<script id="ist-usp-js">
+/* CHANGE #a5-usp: tooltip không tràn màn hình; chạm ô để mở trên mobile, Esc / chạm ngoài để đóng */
+(function(){
+  var boxes=[].slice.call(document.querySelectorAll('.row__usp .intro-box')).filter(function(b){ return b.querySelector('.ist-usp-tip'); });
+  function fit(box){ var t=box.querySelector('[role=tooltip]'); t.style.setProperty('--tip-dx','0px');
+    var r=t.getBoundingClientRect(), dx=0, m=8;
+    if(r.right>innerWidth-m) dx=innerWidth-m-r.right; if(r.left+dx<m) dx=m-r.left;
+    t.style.setProperty('--tip-dx', dx+'px'); }
+  function closeAll(except){ boxes.forEach(function(b){ if(b!==except) b.classList.remove('is-open'); }); }
+  boxes.forEach(function(box){
+    box.addEventListener('mouseenter',function(){ fit(box); });
+    box.querySelector('button').addEventListener('focus',function(){ fit(box); });
+    box.addEventListener('click',function(e){ e.stopPropagation(); closeAll(box); if(box.classList.toggle('is-open')) fit(box); });
+  });
+  document.addEventListener('click',function(){ closeAll(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeAll(); });
 })();
 </script>
 </body>
