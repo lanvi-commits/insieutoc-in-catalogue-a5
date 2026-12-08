@@ -1464,6 +1464,7 @@ table th, table td {
 /* CHANGE #a5-quote — tokens cùng hệ khối Tính giá nhanh bản trang chủ */
 #tinh-gia-a5{--brand-primary:#1673DD; --brand-primary-dark:#0B4FA8; --brand-ink:#111111; --brand-text:#2B2B2B; --brand-muted:#5B6470;
   --brand-line:#D9E2EC; --brand-line-strong:#7B8794; --brand-surface:#FFFFFF; --brand-panel:#EEF3FB; --brand-zalo:#007FF7; --brand-err:#C62828;
+  --brand-cta:#E53935; --brand-cta-dark:#C4161C;  /* CHANGE #a5-red-cta: nút gửi đỏ như form Liên hệ bản trang chủ (user 08/12) */
   --brand-radius:12px; --brand-radius-lg:16px;
   display:flex; flex-direction:column; gap:14px; margin:8px 0 16px; font-family:Montserrat,sans-serif; color:var(--brand-text); text-align:left}
 #tinh-gia-a5 .ist-a5q-calc, #tinh-gia-a5 .ist-a5q-form{margin:0; padding:18px; border:1px solid var(--brand-line); border-radius:var(--brand-radius-lg)}
@@ -1502,8 +1503,10 @@ table th, table td {
 #tinh-gia-a5 .ist-a5q-sum span{font-weight:600; color:var(--brand-text)}
 #tinh-gia-a5 .ist-a5q-acts{display:grid; grid-template-columns:minmax(0,1fr) 52px; gap:10px; margin:14px 0 0}
 #tinh-gia-a5 .ist-a5q-btn{display:flex; align-items:center; justify-content:center; min-height:52px; margin:0; padding:0 16px; border:0; border-radius:var(--brand-radius);
-  background:linear-gradient(90deg, var(--brand-primary), var(--brand-primary-dark)); color:var(--brand-surface); font:700 16px/1.2 Montserrat,sans-serif; text-transform:none; letter-spacing:0; cursor:pointer}
-#tinh-gia-a5 .ist-a5q-btn:hover{background:var(--brand-primary)}
+  background:linear-gradient(90deg, var(--brand-cta), var(--brand-cta-dark)); color:var(--brand-surface); font:700 16px/1.2 Montserrat,sans-serif; text-transform:none; letter-spacing:0;
+  box-shadow:0 8px 20px rgba(196,22,28,.25); cursor:pointer}
+#tinh-gia-a5 .ist-a5q-btn:hover{background:var(--brand-cta-dark)}
+#tinh-gia-a5 .ist-a5q-btn:active{transform:translateY(1px); box-shadow:0 4px 10px rgba(196,22,28,.25)}
 #tinh-gia-a5 .ist-a5q-zalo{display:flex; align-items:center; justify-content:center; height:52px; border-radius:var(--brand-radius); background:var(--brand-zalo)}
 #tinh-gia-a5 .ist-a5q-zalo img{width:34px; height:34px; margin:0}
 #tinh-gia-a5 .ist-a5q-btn:focus-visible, #tinh-gia-a5 .ist-a5q-zalo:focus-visible, #tinh-gia-a5 .ist-a5q-note a:focus-visible{outline:2px solid var(--brand-primary); outline-offset:2px}
@@ -1540,6 +1543,19 @@ table th, table td {
   #tinh-gia-a5 .ist-a5q-zalo{height:44px; border-radius:10px}
   #tinh-gia-a5 .ist-a5q-zalo img{width:30px; height:30px}
   #tinh-gia-a5 .ist-a5q-st{margin:8px 0 0; font-size:13px}
+}
+/* CHANGE #a5-no-call: bỏ nút gọi (~62px) làm cột phải ngắn hơn cột ảnh ở ≥1200px -> trả lại một phần độ thoáng, 850–1199 giữ bản gọn (đã cân) */
+@media (min-width:1200px){
+  #tinh-gia-a5 .ist-a5q-calc, #tinh-gia-a5 .ist-a5q-form{padding:16px 18px 18px}
+  #tinh-gia-a5 .ist-a5q-h{margin:0 0 10px}
+  #tinh-gia-a5 .ist-a5q-grid{gap:8px 12px}
+  #tinh-gia-a5 select, #tinh-gia-a5 input{height:44px}
+  #tinh-gia-a5 textarea{height:64px; min-height:64px}
+  #tinh-gia-a5 .ist-a5q-out{margin:12px 0 0; padding:12px 16px}
+  #tinh-gia-a5 .ist-a5q-acts{grid-template-columns:minmax(0,1fr) 52px; margin:12px 0 0}
+  #tinh-gia-a5 .ist-a5q-btn{min-height:52px; font-size:16px; border-radius:12px}
+  #tinh-gia-a5 .ist-a5q-zalo{height:52px; border-radius:12px}
+  #tinh-gia-a5 .ist-a5q-zalo img{width:34px; height:34px}
 }
 @media (max-width:549px){
   #tinh-gia-a5 .ist-a5q-calc, #tinh-gia-a5 .ist-a5q-form{padding:14px}
@@ -2130,11 +2146,15 @@ sales.insieutoc@gmail.com
   <form class="ist-a5q-form" id="ist-a5q-form" novalidate aria-labelledby="ist-a5q-h2">
     <p class="ist-a5q-h" id="ist-a5q-h2"><span class="ist-a5q-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg></span>Nhận báo giá chính xác</p>
     <p class="ist-a5q-sum">Cấu hình: <span id="ist-a5-sum">A5 dọc · 12 trang · 20 cuốn · ghim lồng · bìa C250 cán mờ, ruột C150</span></p>
+    <!-- CHANGE #a5-send-calc: gửi kèm cấu hình + giá tạm tính của khối Tính giá nhanh (user 08/12); JS cập nhật mỗi lần đổi lựa chọn.
+         Nối CF7 thật: tạo field cùng name (cau-hinh, gia-tam-tinh, so-luong-khac, your-name, your-phone, your-message) rồi chèn vào mail. -->
+    <input type="hidden" name="cau-hinh" id="ist-a5-h-cfg" value="A5 dọc · 12 trang · 20 cuốn · ghim lồng · bìa C250 cán mờ, ruột C150">
+    <input type="hidden" name="gia-tam-tinh" id="ist-a5-h-price" value="960.000đ (48.000đ/cuốn) theo bảng giá">
     <div class="ist-a5q-grid">
-      <div class="ist-a5q-f"><label for="ist-a5-name">Tên của bạn <span class="ist-req" aria-hidden="true">*</span></label><input id="ist-a5-name" type="text" autocomplete="name" required></div>
-      <div class="ist-a5q-f"><label for="ist-a5-phone">Số điện thoại / Zalo <span class="ist-req" aria-hidden="true">*</span></label><input id="ist-a5-phone" type="tel" inputmode="tel" autocomplete="tel" required></div>
-      <div class="ist-a5q-f is-wide" id="ist-a5-qx-f" hidden><label for="ist-a5-qx">Số lượng cần in</label><input id="ist-a5-qx" type="number" min="1" inputmode="numeric" placeholder="Ví dụ: 60"></div>
-      <div class="ist-a5q-f is-wide"><label for="ist-a5-msg">Ghi chú</label><textarea id="ist-a5-msg" rows="3" placeholder="Ngày cần hàng, giấy, đóng gáy… hoặc dán link file thiết kế"></textarea></div>
+      <div class="ist-a5q-f"><label for="ist-a5-name">Tên của bạn <span class="ist-req" aria-hidden="true">*</span></label><input id="ist-a5-name" name="your-name" type="text" autocomplete="name" required></div>
+      <div class="ist-a5q-f"><label for="ist-a5-phone">Số điện thoại / Zalo <span class="ist-req" aria-hidden="true">*</span></label><input id="ist-a5-phone" name="your-phone" type="tel" inputmode="tel" autocomplete="tel" required></div>
+      <div class="ist-a5q-f is-wide" id="ist-a5-qx-f" hidden><label for="ist-a5-qx">Số lượng cần in</label><input id="ist-a5-qx" name="so-luong-khac" type="number" min="1" inputmode="numeric" placeholder="Ví dụ: 60"></div>
+      <div class="ist-a5q-f is-wide"><label for="ist-a5-msg">Ghi chú</label><textarea id="ist-a5-msg" name="your-message" rows="3" placeholder="Ngày cần hàng, giấy, đóng gáy… hoặc dán link file thiết kế"></textarea></div>
     </div>
     <div class="ist-a5q-acts">
       <button type="submit" class="ist-a5q-btn">Gửi yêu cầu báo giá</button>
@@ -2143,17 +2163,7 @@ sales.insieutoc@gmail.com
     <p class="ist-a5q-st" id="ist-a5-st" role="status"></p>
   </form>
 </div>
-				
-				<button itemprop="potentialAction" itemscope itemtype="https://schema.org/CommunicateAction"
-					id="call_again_button" class="single_add_to_cart_button button alt">
-					<meta itemprop="url" content="tel:0903796829">
-					<a href="tel:0903796829">
-						<i class="fa fa-phone" style="color: #E60808;"></i>
-						<span itemprop="name" style="color: #E60808; font-size: 20px;">BÁO GIÁ: 0903 79 68 29</span>
-					</a>
-					<meta itemprop="instrument" content="phone">
-					<meta itemprop="inLanguage" content="vi-VN">
-				</button>
+
 
 				<div id="product-sidebar">
 					<div class="sidebar-inner">
@@ -3084,8 +3094,12 @@ if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_c
     }
     $('ist-a5-time').hidden=other.length>0;  // thời gian in trong bảng chỉ đúng cho cấu hình của bảng
     $('ist-a5-qx-f').hidden=Q.value!=='khac';
-    $('ist-a5-sum').textContent=['A5 '+txt(K).toLowerCase(), P.value+' trang', Q.value==='khac'?'số lượng khác':Q.value+' cuốn', txt(G).toLowerCase(),
+    var cfg=['A5 '+txt(K).toLowerCase(), P.value+' trang', Q.value==='khac'?'số lượng khác':Q.value+' cuốn', txt(G).toLowerCase(),
       V.value==='std'?'bìa C250 cán mờ, ruột C150':'giấy khác'].join(' · ');
+    $('ist-a5-sum').textContent=cfg;
+    // CHANGE #a5-send-calc: 2 ô ẩn đi cùng form
+    $('ist-a5-h-cfg').value=cfg;
+    $('ist-a5-h-price').value=other.length?'Liên hệ báo giá (ngoài bảng giá)':tot.textContent+' ('+unit.textContent.replace(' / ','/')+') theo bảng giá';
   }
   [P,Q,K,G,V].forEach(function(el){ el.addEventListener('change',update); });
   update();
@@ -3098,7 +3112,9 @@ if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_c
       el.setAttribute('aria-invalid', ok?'false':'true'); if(!ok) miss.push(p[1]);
     });
     if(miss.length){ st.className='ist-a5q-st is-err'; st.textContent='Vui lòng điền '+miss.join(', ')+'.'; f.querySelector('[aria-invalid=true]').focus(); return; }
-    st.className='ist-a5q-st'; st.textContent='Bản demo: form chưa nối máy chủ nên chưa gửi đi. Gọi 0903 79 68 29 hoặc Chat Zalo để nhận báo giá ngay.';
+    var qx=$('ist-a5-qx').value.trim();
+    st.className='ist-a5q-st'; st.textContent='Bản demo: form chưa nối máy chủ nên chưa gửi đi. Khi nối sẽ gửi kèm: '+$('ist-a5-h-cfg').value
+      +(qx?' ('+qx+' cuốn)':'')+' — '+$('ist-a5-h-price').value+'. Cần gấp: gọi 0903 79 68 29 hoặc Chat Zalo.';
   });
 })();
 </script>
