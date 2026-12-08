@@ -1470,6 +1470,10 @@ table th, table td {
 #tinh-gia-a5 .ist-a5q-calc{background:var(--brand-panel)}
 #tinh-gia-a5 .ist-a5q-form{background:var(--brand-surface)}
 #tinh-gia-a5 .ist-a5q-h{margin:0 0 12px; font-size:17px; font-weight:800; line-height:1.3; color:var(--brand-ink)}
+/* CHANGE #a5-head-pop: 2 tiêu đề nổi bật — xanh brand (4,4:1 trên nền panel), in hoa như H1/H2 site, ô icon xanh */
+#tinh-gia-a5 .ist-a5q-h{display:flex; align-items:center; gap:10px; font-size:18px; font-weight:800; text-transform:uppercase; letter-spacing:.2px; color:var(--brand-primary)}
+#tinh-gia-a5 .ist-a5q-ic{display:inline-flex; flex:none; align-items:center; justify-content:center; width:32px; height:32px; border-radius:9px;
+  background:linear-gradient(135deg, var(--brand-primary), var(--brand-primary-dark)); color:var(--brand-surface); box-shadow:0 3px 8px rgba(22,115,221,.25)}
 #tinh-gia-a5 .ist-a5q-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px 12px}
 #tinh-gia-a5 .ist-a5q-f{min-width:0}
 #tinh-gia-a5 .ist-a5q-f.is-wide{grid-column:1 / -1}
@@ -1511,16 +1515,18 @@ table th, table td {
 @media (min-width:850px){
   #tinh-gia-a5{gap:10px; margin:4px 0 12px}
   #tinh-gia-a5 .ist-a5q-calc, #tinh-gia-a5 .ist-a5q-form{padding:12px 14px 14px}
-  #tinh-gia-a5 .ist-a5q-h{margin:0 0 8px; font-size:15px}
-  #tinh-gia-a5 .ist-a5q-grid{grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px 10px}
+  #tinh-gia-a5 .ist-a5q-h{margin:0 0 8px; font-size:17px}
+  #tinh-gia-a5 .ist-a5q-ic{width:28px; height:28px; border-radius:8px}
+  #tinh-gia-a5 .ist-a5q-ic svg{width:16px; height:16px}
+  #tinh-gia-a5 .ist-a5q-grid{grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px 10px}
   #tinh-gia-a5 .ist-a5q-calc .ist-a5q-f.is-wide{grid-column:span 2}
   #tinh-gia-a5 .ist-a5q-form .ist-a5q-f.is-wide{grid-column:1 / -1}
   #tinh-gia-a5 .ist-a5q-form .ist-a5q-f:nth-child(2){grid-column:span 2}  /* Tên | SĐT/Zalo (nhãn dài hơn) */
   #tinh-gia-a5 label{margin:0 0 3px; font-size:12px}
   #tinh-gia-a5 select, #tinh-gia-a5 input{height:40px; padding:0 10px; font-size:14px; border-radius:8px}
   #tinh-gia-a5 textarea{min-height:56px; padding:8px 10px; font-size:14px; border-radius:8px}
-  #tinh-gia-a5 textarea{height:56px}
-  #tinh-gia-a5 .ist-a5q-out{margin:10px 0 0; padding:10px 14px}
+  #tinh-gia-a5 textarea{height:48px; min-height:48px}  /* #a5-head-pop: bù chiều cao tiêu đề to hơn, giữ 2 cột cân */
+  #tinh-gia-a5 .ist-a5q-out{margin:8px 0 0; padding:10px 14px}
   #tinh-gia-a5 .ist-a5q-total{gap:2px 10px}
   #tinh-gia-a5 .ist-a5q-total span{font-size:12px}
   #tinh-gia-a5 .ist-a5q-total b{font-size:22px}
@@ -1539,6 +1545,10 @@ table th, table td {
   #tinh-gia-a5 .ist-a5q-calc, #tinh-gia-a5 .ist-a5q-form{padding:14px}
   #tinh-gia-a5 .ist-a5q-grid{gap:8px 10px}
   #tinh-gia-a5 .ist-a5q-total b{font-size:23px}
+}
+@media (max-width:399px){
+  #tinh-gia-a5 .ist-a5q-h{gap:8px; font-size:16px; letter-spacing:0}  /* "NHẬN BÁO GIÁ CHÍNH XÁC" vừa 1 dòng ở 360px */
+  #tinh-gia-a5 .ist-a5q-ic{width:28px; height:28px}
 }
 </style>
 <style id="ist-a5-top-css">
@@ -2082,7 +2092,7 @@ sales.insieutoc@gmail.com
 <!-- CHANGE #a5-quote: form decal (CF7 23001) -> Tính giá nhanh + Nhận báo giá theo bảng giá A5 trên trang (user 08/12) -->
 <div class="ist-a5q" id="tinh-gia-a5">
   <div class="ist-a5q-calc" role="group" aria-labelledby="ist-a5q-h1">  <!-- div, không phải form: chỉ để tính -->
-    <p class="ist-a5q-h" id="ist-a5q-h1">Tính giá nhanh</p>
+    <p class="ist-a5q-h" id="ist-a5q-h1"><span class="ist-a5q-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6.5h8M8 11h.01M12 11h.01M16 11h.01M8 14.5h.01M12 14.5h.01M16 14.5h.01M8 18h.01M12 18h.01M16 18h.01"/></svg></span>Tính giá nhanh</p>
     <div class="ist-a5q-grid">
       <div class="ist-a5q-f"><label for="ist-a5-p">Số trang</label><select id="ist-a5-p"><option value="12">12 trang</option><option value="16">16 trang</option><option value="20">20 trang</option><option value="24">24 trang</option><option value="28">28 trang</option><option value="32">32 trang</option><option value="36">36 trang</option><option value="40">40 trang</option><option value="44">44 trang</option><option value="48">48 trang</option><option value="52">52 trang</option></select></div>
       <div class="ist-a5q-f"><label for="ist-a5-q">Số lượng</label><select id="ist-a5-q"><option value="20">20 cuốn</option><option value="30">30 cuốn</option><option value="40">40 cuốn</option><option value="50">50 cuốn</option><option value="70">70 cuốn</option><option value="100">100 cuốn</option><option value="200">200 cuốn</option><option value="300">300 cuốn</option><option value="500">500 cuốn</option><option value="khac">Số lượng khác</option></select></div>
@@ -2097,7 +2107,7 @@ sales.insieutoc@gmail.com
     </div>
   </div>
   <form class="ist-a5q-form" id="ist-a5q-form" novalidate aria-labelledby="ist-a5q-h2">
-    <p class="ist-a5q-h" id="ist-a5q-h2">Nhận báo giá chính xác</p>
+    <p class="ist-a5q-h" id="ist-a5q-h2"><span class="ist-a5q-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg></span>Nhận báo giá chính xác</p>
     <p class="ist-a5q-sum">Cấu hình: <span id="ist-a5-sum">A5 dọc · 12 trang · 20 cuốn · ghim lồng · bìa C250 cán mờ, ruột C150</span></p>
     <div class="ist-a5q-grid">
       <div class="ist-a5q-f"><label for="ist-a5-name">Tên của bạn <span class="ist-req" aria-hidden="true">*</span></label><input id="ist-a5-name" type="text" autocomplete="name" required></div>
