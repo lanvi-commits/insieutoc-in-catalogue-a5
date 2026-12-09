@@ -1646,10 +1646,13 @@ section.ist-ct-sec :is(p, li, dd, dt, figcaption, summary, blockquote), section.
 section.ist-ct-sec :is(h1, h2, h3, h4), section.ist-ct-sec .ist-vs-lead p, section.ist-ct-sec .ist-vs-wc-t{text-wrap: balance;}
 /* ảnh A5 giữ khung 16:9 của WP (file 800×600 có 2 dải trắng trên/dưới, cắt 16:9 là để giấu) -> ảnh thấp hơn bản In Catalogue
    nên thẻ "Tóm tắt nhanh" gọn hơn một chút để che ít ảnh */
-@media (min-width:768px){section[aria-labelledby="h.p6ok8raboqh4"] .ist-vs-ovl ul.ist-vs-ticks{left:12px; bottom:12px; gap:4px; padding:10px 14px 10px 10px}
-  section[aria-labelledby="h.p6ok8raboqh4"] .ist-vs-ovl ul.ist-vs-ticks > li{gap:8px; font-size:13.5px !important; line-height:1.4}
+/* CHANGE #a5-lagi-air: user 09/12 "bị sát quá" -> nới cách dòng 4 -> 8px, dòng 1.4 -> 1.5, đệm như bản In Catalogue */
+@media (min-width:768px){section[aria-labelledby="h.p6ok8raboqh4"] .ist-vs-ovl ul.ist-vs-ticks{left:12px; bottom:12px; gap:8px; padding:14px 18px 14px 14px}
+  section[aria-labelledby="h.p6ok8raboqh4"] .ist-vs-ovl ul.ist-vs-ticks > li{gap:10px; font-size:13.5px !important; line-height:1.5}
   section[aria-labelledby="h.p6ok8raboqh4"] .ist-vs-ovl .ist-vs-tick{width:19px; height:19px}
   section[aria-labelledby="h.p6ok8raboqh4"] .ist-vs-ovl .ist-vs-tick svg{width:11px; height:11px}}
+@media (max-width:767px){section[aria-labelledby="h.p6ok8raboqh4"] .ist-vs-ovl ul.ist-vs-ticks{gap:6px; padding:11px 14px 11px 11px}
+  section[aria-labelledby="h.p6ok8raboqh4"] .ist-vs-ovl ul.ist-vs-ticks > li{gap:8px; line-height:1.45}}
 </style>
 </head>
 
