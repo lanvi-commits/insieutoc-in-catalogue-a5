@@ -712,7 +712,8 @@ html body section.ist-vs-blk .ist-vs-in .ist-mau-tabs .ist-mau-nav{margin-top:12
    -> trả danh sách trong section về như bản In Catalogue */
 .product-sub section.ist-vs ul, .product-sub section.ist-vs ol{margin-left:0 !important}
 .product-sub section.ist-vs ul.ist-vs-checks, .product-sub section.ist-vs ol.ist-vs-steps, .product-sub section.ist-vs ol.ist-vs-specnav,
-.product-sub section.ist-vs ul.ist-mau-grid, .product-sub section.ist-vs ul.ist-vs-ticks{padding-inline-start:0 !important}
+.product-sub section.ist-vs ul.ist-mau-grid{padding-inline-start:0 !important}
+/* KHÔNG gộp ul.ist-vs-ticks vào đây: thẻ "Tóm tắt nhanh" khối Là gì? cần đệm trái 16/14px (lagi_fix) — gộp vào là tick dính viền lại (user 10/12) */
 .product-sub section.ist-vs ul.ist-vs-bul{padding-inline-start:20px !important}
 .product-sub section.ist-vs li{margin-left:0}
 /* nền xanh nhạt của section xen kẽ tràn hết bề ngang màn hình (section nằm trong khung tab Mô tả) */
