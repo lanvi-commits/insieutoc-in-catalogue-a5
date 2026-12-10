@@ -1660,6 +1660,57 @@ section[aria-labelledby="h.p6ok8raboqh4"] .ist-vs-ovl ul.ist-vs-ticks{margin-lef
 @media (min-width:850px){section[aria-labelledby="h.p6ok8raboqh4"] .ist-vs-split{align-items:center}}
 </style>
 <link rel="stylesheet" id="ist-a5-vs-css" href="assets/ist-a5-vs.css">
+<style id="ist-toc-css">
+/* CHANGE #a5-toc: lọc từ assets/ist-catalogue.css bản In Catalogue */
+.ist-toc{--brand-primary:#1673DD; --brand-primary-dark:#0B4FA8; --brand-ink:#111111; --brand-muted:#5B6470; --brand-line:#D9E2EC; --brand-surface:#FFFFFF;
+  position:sticky; top:0; z-index:20; background:var(--brand-surface); border-bottom:1px solid var(--brand-line); transition:box-shadow .2s ease-out, opacity .2s ease-out}
+.ist-toc.is-stuck{box-shadow:0 6px 16px rgba(17,17,17,.07)}
+.ist-toc.is-off{opacity:0; visibility:hidden; pointer-events:none}
+.ist-toc-in{display:flex; align-items:center; gap:8px; max-width:1193px; margin:0 auto; padding:0 20px}
+.ist-toc .ist-toc-list{position:relative; display:flex; flex:1 1 auto; min-width:0; gap:8px; margin:0; padding:0; list-style:none; overflow-x:auto; scrollbar-width:none; scroll-behavior:smooth}
+.ist-toc .ist-toc-list::-webkit-scrollbar{display:none}
+.ist-toc .ist-toc-list li{flex:none; margin:0; list-style:none}
+.ist-toc-list a{position:relative; display:block; max-width:320px; padding:16px 14px; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; color:var(--brand-ink); font-size:15.5px; font-weight:500; line-height:24px; text-decoration:none}
+.ist-toc-list a::after{content:""; position:absolute; left:0; right:0; bottom:0; height:3px; border-radius:3px 3px 0 0; background:transparent}
+.ist-toc-list a:hover{color:var(--brand-primary-dark)}
+.ist-toc-list a[aria-current="true"]{color:var(--brand-primary)}
+.ist-toc-list a[aria-current="true"]::after{background:var(--brand-primary)}
+.ist-toc-list a:focus-visible{outline:2px solid var(--brand-primary); outline-offset:-4px; border-radius:6px}
+.ist-toc-btn{flex:none; display:grid; place-items:center; width:44px; height:44px; margin:0; padding:0; border:1px solid var(--brand-line); border-radius:50%; background:var(--brand-surface); color:var(--brand-muted); cursor:pointer; transition:opacity .2s ease-out, border-color .2s ease-out}
+.ist-toc-btn svg{width:18px; height:18px}
+.ist-toc-btn:hover:not(:disabled){border-color:var(--brand-primary); color:var(--brand-primary)}
+.ist-toc-btn:focus-visible{outline:2px solid var(--brand-primary); outline-offset:2px}
+.ist-toc-btn:disabled{opacity:.35; cursor:default}
+@media (max-width:767px){.ist-toc-in{padding:0 8px; gap:4px}
+.ist-toc-btn{width:36px; height:36px}
+.ist-toc-list a{max-width:220px; padding:13px 10px; font-size:14px}
+}
+html.ist-toc-pinned #header .header-wrapper.stuck{transform:translateY(-110%)!important; box-shadow:none!important; pointer-events:none}
+@media (prefers-reduced-motion:reduce){.ist-toc,.ist-toc-btn{transition:none}
+.ist-toc .ist-toc-list{scroll-behavior:auto}
+}
+.ist-toc .ist-toc-list{gap:4px; padding:8px 0}
+.ist-toc-list a{padding:8px 16px; border-radius:999px; transition:background-color .2s ease-out, color .2s ease-out}
+.ist-toc-list a::after{content:none}
+.ist-toc-list a:hover{background:#F2F7FD}
+.ist-toc-list a[aria-current="true"]{background:#E3EEFC; color:var(--brand-primary-dark); font-weight:600}
+.ist-toc-list a:focus-visible{outline-offset:2px; border-radius:999px}
+@media (max-width:767px){.ist-toc .ist-toc-list{padding:6px 0}
+.ist-toc-list a{padding:7px 12px}
+}
+@media (prefers-reduced-motion:reduce){.ist-toc-list a{transition:none}
+}
+.ist-toc{background:#E3EEFC; border-bottom:1px solid #C9DDF5}
+.ist-toc-list a:hover{background:rgba(255,255,255,.6)}
+.ist-toc-list a[aria-current="true"]{background:var(--brand-surface); box-shadow:0 1px 3px rgba(11,79,168,.14)}
+.ist-toc-btn{background:var(--brand-surface); border-color:#C9DDF5}
+html body .ist-toc-list a{font-size:14px}
+@media (max-width:767px){html body .ist-toc-list a{font-size:13px}
+}
+/* A5: tab Mô tả nằm trong .product-sub — mục lục không bị đẩy lề/viết hoa bởi theme */
+html body .ist-toc .ist-toc-list{margin-left:0 !important; padding-inline-start:0 !important}
+html body .ist-toc .ist-toc-list a{text-transform:none; letter-spacing:normal}
+</style>
 </head>
 
 <body class="wp-singular product-template-default single single-product postid-23998 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce woocommerce-page woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -2238,33 +2289,7 @@ sales.insieutoc@gmail.com
 		</div>
 	</div>
 	
-    	<ul id="sticky-menu" class="tabs wc-tabs product-tabs small-nav-collapse nav-uppercase nav nav-tabs nav-normal"
-		style="justify-content: center; border-top: 1px solid #E1E1E1; min-height: 57px;" role="tablist">
-		<li class="description_tab" onclick="removeActive('tab-description')">
-			<a href="#tab-description">Mô tả sản phẩm</a>
-		</li>
-		<li class="description_tab" onclick="removeActive('tab-qa')">
-			<a href="#tab-qa">Câu hỏi thường gặp</a>
-		</li>
-				<li class="description_tab" onclick="removeActive('tab-bst')">
-			<a href="#tab-bst">Bộ sưu tập</a>
-		</li>
-		
-				
-		<a id="hotline_insieutoc" href="tel:0903796829" style="display: none; background: #E60808 !important;
-							margin-left: 10px;
-							box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
-							border-radius: 15px;
-							float: right;">
-			<span style="font-weight: 700;
-							line-height: 40px;
-							color: #FFFFFF;
-							margin: 20px;
-							font-size: 20px;">
-				HOTLINE: 0903 79 68 29
-			</span>
-		</a>
-	</ul>
+    	<nav class="ist-toc" id="ist-toc" aria-label="Mục lục"><!-- CHANGE #a5-toc: mục lục như bản In Catalogue thay thanh tab cũ (user 10/12) --><div class="ist-toc-in"><button type="button" class="ist-toc-btn ist-toc-prev" aria-label="Cuộn mục lục sang trái" disabled><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><ol class="ist-toc-list"><li><a href="#h.p6ok8raboqh4" title="Catalogue A5 là gì?">A5 là gì?</a></li><li><a href="#h.pivrak57v6jz" title="Bảng giá in catalogue A5 giá rẻ Tp.HCM">Bảng giá</a></li><li><a href="#h.ofuvattc06cf" title="Ưu điểm nổi bật của in catalogue A5">Ưu điểm</a></li><li><a href="#h.hz22yjcn9vn4" title="In catalogue A5 ứng dụng trong trường hợp nào?">Ứng dụng</a></li><li><a href="#h.4mmz29v0lutq" title="Catalogue khổ A5 có mấy loại?">Có mấy loại</a></li><li><a href="#h.mifys9n1i34u" title="Quy cách in ấn catalogue A5">Quy cách in</a></li><li><a href="#h.joprc7tynkf5" title="In Catalogue A5 cần lưu ý gì?">Lưu ý khi in</a></li><li><a href="#h.jhmc6dst5i9k" title="Mẫu catalogue A5 In Siêu Tốc đã thực hiện">Mẫu đã in</a></li><li><a href="#h.msmyd6mb8rgy" title="Quy trình đặt in catalogue A5 tại In Siêu Tốc">Quy trình đặt in</a></li><li><a href="#h.8gtqqnv2feux" title="Vì sao bạn nên chọn in catalogue A5 tại In Siêu Tốc?">Vì sao chọn</a></li><li><a href="#h.hvi9g9v7icck" title="Câu hỏi thường gặp về in catalogue A5">Câu hỏi thường gặp</a></li></ol><button type="button" class="ist-toc-btn ist-toc-next" aria-label="Cuộn mục lục sang phải"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></nav>
 
 	<div class="product-footer" style="padding-top: 10px;">
 		<div class="row">
@@ -2485,6 +2510,7 @@ sales.insieutoc@gmail.com
 	// add breadcrumbs + header
 
 	function myFunction() {
+		if (!header) return;  // CHANGE #a5-toc: thanh tab đã thay bằng mục lục
 		// console.log("window.pageYOffset " + window.pageYOffset);
 		// var currentHeight = document.getElementsByClassName('header-wrapper')[0].clientHeight;
 		if (window.pageYOffset > heightToSticky) {
@@ -3048,6 +3074,62 @@ if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_c
 })();
 </script>
 <script id="ist-a5-vs-js" src="assets/ist-a5-vs.js" defer></script>
+<script id="ist-toc-js">
+/* #ist-toc-js */
+try{
+/* CHANGE #ct-toc: mục đang đọc + nút cuộn dải + ẩn khi qua hết nội dung (user 08/12) */
+(function(){
+  var nav=document.getElementById('ist-toc'); if(!nav) return;
+  var list=nav.querySelector('.ist-toc-list'), prev=nav.querySelector('.ist-toc-prev'), next=nav.querySelector('.ist-toc-next');
+  var links=[].slice.call(list.querySelectorAll('a'));
+  var secs=links.map(function(a){ var h=document.getElementById(a.hash.slice(1)); return h && h.closest('section'); });
+  var last=secs[secs.length-1], cur=-1, ticking=false;
+  var smooth=!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var root=document.documentElement, hw=document.querySelector('#header .header-wrapper'), hH=70;
+  function headerH(){  /* chiều cao header khi đang dính (đo lúc header còn hiện) */
+    if(hw && hw.classList.contains('stuck') && !root.classList.contains('ist-toc-pinned')) hH=hw.offsetHeight||hH;
+    return hH;
+  }
+  function arrows(){
+    prev.disabled=list.scrollLeft<=2;
+    next.disabled=list.scrollLeft+list.clientWidth>=list.scrollWidth-2;
+  }
+  function center(a){
+    var x=a.offsetLeft-(list.clientWidth-a.offsetWidth)/2;
+    list.scrollTo({left:Math.max(0,x), behavior:smooth?'smooth':'auto'});
+  }
+  function update(){
+    ticking=false;
+    var navTop=nav.getBoundingClientRect().top, line=nav.offsetHeight+30, idx=-1;
+    var off=!!last && last.getBoundingClientRect().bottom<line;
+    var pinned=!off && navTop<=headerH();  /* mục lục chạm đáy header → header nhường chỗ */
+    root.classList.toggle('ist-toc-pinned', pinned);
+    nav.classList.toggle('is-stuck', navTop<=1);
+    for(var i=0;i<secs.length;i++){ if(secs[i] && secs[i].getBoundingClientRect().top<=line) idx=i; }
+    nav.classList.toggle('is-off', off);
+    if(idx!==cur){
+      cur=idx;
+      links.forEach(function(a,i){ if(i===idx) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current'); });
+      if(idx>=0) center(links[idx]);
+    }
+  }
+  function req(){ if(!ticking){ ticking=true; requestAnimationFrame(update); } }
+  prev.addEventListener('click',function(){ list.scrollBy({left:-list.clientWidth*.7, behavior:smooth?'smooth':'auto'}); });
+  next.addEventListener('click',function(){ list.scrollBy({left:list.clientWidth*.7, behavior:smooth?'smooth':'auto'}); });
+  links.forEach(function(a,i){ a.addEventListener('click',function(ev){  /* ist-toc-go: tự cuộn, không để theme trừ chiều cao header */
+    var h=document.getElementById(a.hash.slice(1)); if(!h) return;
+    ev.preventDefault(); ev.stopPropagation();
+    var y=h.getBoundingClientRect().top+window.pageYOffset-(nav.offsetHeight+16);
+    window.scrollTo({top:Math.max(0,y), behavior:smooth?'smooth':'auto'});
+    if(history.replaceState) history.replaceState(null,'',a.hash);
+  }); });
+  list.addEventListener('scroll',arrows,{passive:true});
+  window.addEventListener('scroll',req,{passive:true});
+  window.addEventListener('resize',function(){ arrows(); req(); });
+  arrows(); update();
+})();
+}catch(e){console.error('#ist-toc-js',e);}
+</script>
 </body>
 
 </html>
