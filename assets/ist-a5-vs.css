@@ -1,4 +1,4 @@
-/* lọc từ bản In Catalogue: 471 rule/@media, 138 class ist-* */
+/* lọc từ bản In Catalogue: 471 rule/@media, 143 class ist-* */
 table.ist-ct-price caption{caption-side:top; text-align:left; border:1px solid #ddd; border-bottom:0; padding:8px 7.2px; font-size:14.4px; line-height:18.72px; color:#666}
 table.ist-ct-price caption p{margin:7.2px 0}
 table.ist-ct-price th{font-weight:400; text-transform:none; letter-spacing:normal; font-size:14.4px; line-height:18.72px; color:#666; text-align:left; vertical-align:middle; padding:8px 8px 8px 7.2px; border-bottom:1px solid #ddd}
@@ -304,51 +304,51 @@ section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-media figure.wp-caption:nth-ch
 .ist-vs-tp-t{column-gap:44px; column-fill:balance}
 .ist-vs-tp-t p{text-align:justify; text-justify:inter-word; text-wrap:pretty; orphans:3; widows:3}
 @media (max-width:849px){.ist-vs-tp-t p{text-align:left}
-}@media (min-width:850px){section[aria-labelledby="h.ofuvattc06cf"].ist-vs-blk{padding:30px 0}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-in > h2{margin-bottom:14px; padding-bottom:10px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-lead{max-width:none; margin-bottom:16px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-split{gap:40px; margin:0}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why{gap:8px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-i > summary{gap:12px; padding:8px 12px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-ic{width:30px; height:30px; border-radius:9px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-ic svg{width:15px; height:15px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-ch{width:32px; height:32px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-ch svg{width:17px; height:17px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs .ist-vs-why-t,section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-t{font-size:16px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-b{padding:0 16px 12px 54px; font-size:15px; line-height:1.6}
-section[aria-labelledby="h.ofuvattc06cf"] div.ist-vs-quote{margin:18px 0 0; padding:12px 16px; font-size:14.5px; line-height:1.6}
-}section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-col div.ist-vs-quote{margin-top:14px}
-@media (min-width:850px){section[aria-labelledby="h.ofuvattc06cf"].ist-vs-blk{padding:24px 0}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why{gap:7px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-i > summary{padding:6px 12px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-b{padding-bottom:10px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-col div.ist-vs-quote{margin-top:12px; padding:10px 16px}
-}section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-in > h2{text-align:center}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-in > h2::after{left:50%; transform:translateX(-50%)}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-lead{margin-left:auto; margin-right:auto; text-align:center}
-@media (min-width:850px){section[aria-labelledby="h.ofuvattc06cf"].ist-vs-blk{padding:18px 0}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-in > h2{margin-bottom:10px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-lead{margin-bottom:12px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-i > summary{padding:4px 12px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why{gap:6px}
+}@media (min-width:850px){section[aria-labelledby="h.ofuvattc06cf"].ist-vs-blk,section[aria-labelledby="h.hz22yjcn9vn4"].ist-vs-blk{padding:30px 0}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-in > h2,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-in > h2{margin-bottom:14px; padding-bottom:10px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-lead,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-lead{max-width:none; margin-bottom:16px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-split,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-split{gap:40px; margin:0}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why{gap:8px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-i > summary,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-i > summary{gap:12px; padding:8px 12px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-ic,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-ic{width:30px; height:30px; border-radius:9px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-ic svg,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-ic svg{width:15px; height:15px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-ch,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-ch{width:32px; height:32px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-ch svg,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-ch svg{width:17px; height:17px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs .ist-vs-why-t,section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-t,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs .ist-vs-why-t,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-t{font-size:16px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-b,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-b{padding:0 16px 12px 54px; font-size:15px; line-height:1.6}
+section[aria-labelledby="h.ofuvattc06cf"] div.ist-vs-quote,section[aria-labelledby="h.hz22yjcn9vn4"] div.ist-vs-quote{margin:18px 0 0; padding:12px 16px; font-size:14.5px; line-height:1.6}
+}section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-col div.ist-vs-quote,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-col div.ist-vs-quote{margin-top:14px}
+@media (min-width:850px){section[aria-labelledby="h.ofuvattc06cf"].ist-vs-blk,section[aria-labelledby="h.hz22yjcn9vn4"].ist-vs-blk{padding:24px 0}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why{gap:7px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-i > summary,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-i > summary{padding:6px 12px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-b,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-b{padding-bottom:10px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-col div.ist-vs-quote,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-col div.ist-vs-quote{margin-top:12px; padding:10px 16px}
+}section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-in > h2,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-in > h2{text-align:center}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-in > h2::after,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-in > h2::after{left:50%; transform:translateX(-50%)}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-lead,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-lead{margin-left:auto; margin-right:auto; text-align:center}
+@media (min-width:850px){section[aria-labelledby="h.ofuvattc06cf"].ist-vs-blk,section[aria-labelledby="h.hz22yjcn9vn4"].ist-vs-blk{padding:18px 0}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-in > h2,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-in > h2{margin-bottom:10px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-lead,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-lead{margin-bottom:12px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-i > summary,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-i > summary{padding:4px 12px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why{gap:6px}
 }.ist-vs-in > h2{text-align:center}
 .ist-vs-in > h2::after{left:50%; transform:translateX(-50%)}
 .ist-vs-in > .ist-vs-lead{margin-left:auto; margin-right:auto; text-align:center}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-ic{width:24px; height:24px; border-radius:7px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-ic svg{width:13px; height:13px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-ch{width:24px; height:24px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-ch svg{width:14px; height:14px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-b{padding-left:48px}
-@media (max-width:849px){section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-ic{width:26px; height:26px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-ch{width:28px; height:28px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-b{padding-left:14px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-ic,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-ic{width:24px; height:24px; border-radius:7px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-ic svg,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-ic svg{width:13px; height:13px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-ch,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-ch{width:24px; height:24px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-ch svg,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-ch svg{width:14px; height:14px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-b,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-b{padding-left:48px}
+@media (max-width:849px){section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-ic,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-ic{width:26px; height:26px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-ch,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-ch{width:28px; height:28px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-b,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-b{padding-left:14px}
 }@media (min-width:850px){html body section.ist-vs-blk .ist-vs-in p,html body section.ist-vs-blk .ist-vs-in li{font-size:16px}
 html body section.ist-vs-blk .ist-vs-in > .ist-vs-lead p{font-size:15px}
 html body section.ist-vs-blk .ist-vs-in .ist-vs-ticks > li{font-size:14.5px}
-}@media (min-width:850px){section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why{gap:10px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-i > summary{gap:14px; padding:10px 14px}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-b{padding:2px 20px 16px 52px; line-height:1.65}
-section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-col div.ist-vs-quote{margin-top:16px; padding:12px 18px}
+}@media (min-width:850px){section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why{gap:10px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-i > summary,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-i > summary{gap:14px; padding:10px 14px}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-b,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-b{padding:2px 20px 16px 52px; line-height:1.65}
+section[aria-labelledby="h.ofuvattc06cf"] .ist-vs-why-col div.ist-vs-quote,section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-why-col div.ist-vs-quote{margin-top:16px; padding:12px 18px}
 }section[aria-labelledby="h.mifys9n1i34u"] .ist-vs-specnav a{transition:border-color .2s ease-out, background-color .2s ease-out, color .2s ease-out}
 section[aria-labelledby="h.mifys9n1i34u"] .ist-vs-specnav a[aria-selected="true"]{border-color:var(--brand-primary); background:#E3EEFC; color:var(--brand-primary-dark)}
 section[aria-labelledby="h.mifys9n1i34u"] .ist-vs-specnav a:focus-visible{outline:2px solid var(--brand-primary); outline-offset:2px}
@@ -725,16 +725,9 @@ html body .product-sub section.ist-vs h3{text-transform:none}
 html body .product-sub section.ist-vs .ist-vs-wc-cta{text-transform:none; letter-spacing:normal}
 /* Bảng giá: đầu cột + cột số trang đậm như bảng bản In Catalogue */
 .ist-a5-pb table.ist-ct-price thead th, .ist-a5-pb table.ist-ct-price tbody th{font-weight:700; color:var(--brand-ink)}
-/* Có mấy loại: 1 ảnh mỗi loại -> chữ | ảnh thay cho chữ 2 cột + slider */
-@media (min-width:850px){.ist-a5-types .ist-vs-tp-g{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:28px; align-items:start}
-  .ist-a5-types .ist-vs-tp-t{columns:1}}
-.ist-a5-types .ist-a5-tp-one figure{margin:0}
-/* Quy cách: 6 ô 1 hàng; danh sách trong ô có chấm như mục Ứng dụng */
+/* Quy cách: 6 ô 1 hàng */
 @media (min-width:1200px){.ist-vs ol.ist-vs-specnav{grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media (min-width:850px) and (max-width:1199px){.ist-vs ol.ist-vs-specnav{grid-template-columns:repeat(3,minmax(0,1fr))}}  /* 1024: 6 ô 1 hàng bị cắt chữ */
-section[aria-labelledby="h.mifys9n1i34u"] ul.ist-vs-bul{margin:0 0 14px; padding:0 0 0 22px !important; list-style:disc}
-section[aria-labelledby="h.mifys9n1i34u"] ul.ist-vs-bul > li{margin:0 0 10px; padding:0; list-style:disc; line-height:1.65}
-section[aria-labelledby="h.mifys9n1i34u"] ul.ist-vs-bul > li::marker{color:var(--brand-primary)}
 /* Cần lưu ý: 7 thẻ -> 4 + 3 (hàng dưới căn giữa) thay cho 5 + 2 */
 @media (min-width:1024px){html body section[aria-labelledby="h.joprc7tynkf5"] ul.ist-vs-checks{grid-template-columns:repeat(8,minmax(0,1fr))}
   html body section[aria-labelledby="h.joprc7tynkf5"] ul.ist-vs-checks > li:nth-child(n){grid-column:span 2}  /* :nth-child(n) để thắng rule li:nth-child(n+4){grid-column:auto} của bản gốc */
@@ -743,3 +736,48 @@ section[aria-labelledby="h.mifys9n1i34u"] ul.ist-vs-bul > li::marker{color:var(-
 .ist-a5-mau .ist-mau-card img{display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover}
 /* 6 ô quy cách: thu đệm để "Chất liệu giấy" không gãy 2 dòng */
 @media (min-width:1200px){html body section[aria-labelledby="h.mifys9n1i34u"] .ist-vs-specnav a{padding-left:12px; padding-right:10px; gap:8px; white-space:nowrap}}
+/* Ứng dụng: accordion như Ưu điểm nhưng đảo bố cục — ảnh trái hẹp | accordion phải rộng; mobile accordion lên trước (user 10/12) */
+@media (min-width:850px){.ist-vs .ist-vs-split.ist-a5-rev{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr); align-items:center}}
+@media (max-width:849px){.ist-vs .ist-a5-rev > .ist-vs-media{order:2}}
+section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-split.ist-a5-rev + div.ist-vs-quote{margin-top:18px}
+/* ==== Quy cách theo kiểu ô bản In Catalogue (user 10/12 "từ function đến minh hoạ") ==== */
+.product-sub section.ist-vs ul.ist-vs-sizes, .product-sub section.ist-vs ul.ist-vs-papers, .product-sub section.ist-vs ul.ist-vs-vs,
+.product-sub section.ist-vs ol.ist-vs-ol{padding-inline-start:0 !important}
+.product-sub section.ist-vs ol.ist-vs-ol{padding-inline-start:20px !important}
+/* Kích thước: ô giấy theo số đo trong chữ (thắng rule gốc ép cỡ theo thứ tự thẻ) */
+.ist-a5-sh, html body section.ist-vs-blk #kich-thuoc-in-catalogue .ist-vs-sizes .ist-vs-sheet.ist-a5-sh{width:var(--w)!important; height:var(--h)!important}
+.ist-vs-sheet.ist-a5-bleed{outline:2px dashed var(--brand-red); outline-offset:4px; color:var(--brand-red-dark)}
+.ist-vs-sheet.ist-a5-safe{position:relative}
+.ist-vs-sheet.ist-a5-safe::after{content:""; position:absolute; inset:7px; border:1.5px dashed var(--brand-primary); border-radius:2px}
+#kich-thuoc-in-catalogue .ist-vs-sizes-v:has(.ist-a5-pg-l){gap:0}
+.ist-vs-sheet.ist-a5-pg-l{border-radius:3px 0 0 3px; box-shadow:inset -8px 0 6px -6px rgba(11,79,168,.35)}
+.ist-vs-sheet.ist-a5-pg-r{border-left-width:1px; border-radius:0 3px 3px 0; box-shadow:inset 8px 0 6px -6px rgba(11,79,168,.35)}
+/* Chất liệu giấy: 5 thẻ 1 hàng ở màn rộng; ô tròn nhãn = ảnh bề mặt giấy */
+@media (min-width:1200px){.ist-vs ul.ist-vs-papers.ist-a5-papers{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.ist-vs .ist-a5-hs-couche .ist-vs-hs-ic, .ist-vs .ist-a5-hs-couche-mo .ist-vs-hs-ic{background:#EEE url("../wp-content/uploads/2024/10/giay-couche-be-mat.jpg") center/cover}
+.ist-vs .ist-a5-hs-bristol .ist-vs-hs-ic{background:#EEE url("../wp-content/uploads/2024/11/giay-bristol-be-mat.jpg") center/cover}
+.ist-vs .ist-a5-hs-ivory .ist-vs-hs-ic{background:#EEE url("../wp-content/uploads/2024/10/giay-ivory-be-mat.jpg") center/cover}
+.ist-vs .ist-a5-hs-offset .ist-vs-hs-ic{background:#EEE url("../wp-content/uploads/2024/10/giay-ford-be-mat.jpg") center/cover}
+/* Số trang: thanh khoảng số trang theo kiểu đóng */
+.ist-vs .ist-a5-pgbind{margin:14px 0 4px}
+.ist-vs .ist-a5-pgbind .ist-vs-time-bar i{background:var(--brand-primary)}
+.ist-vs .ist-a5-pgbind .ist-vs-time-fast .ist-vs-time-bar i{background:var(--brand-red)}
+.ist-vs .ist-a5-pgbind b{white-space:nowrap}
+/* Đóng gáy: hình kiểu gáy trong khung thẻ khổ giấy */
+.ist-vs ul.ist-a5-binds .ist-vs-sizes-v{flex-direction:column; align-items:center; justify-content:flex-end; gap:6px; height:auto; min-height:120px}
+.ist-a5-binds .ist-vs-sizes-v svg{width:108px; height:72px}
+.ist-a5-binds .ist-vs-sizes-v em{font-style:normal; font-size:12px; font-weight:700; letter-spacing:.02em; text-transform:uppercase; color:var(--brand-red-dark)}
+.ist-a5-binds svg .pg{fill:#F3F8FE; stroke:var(--brand-primary); stroke-width:2}
+.ist-a5-binds svg .sp{stroke:var(--brand-primary-dark); stroke-width:2}
+.ist-a5-binds svg .st{fill:var(--brand-ink)}
+.ist-a5-binds svg .cv{fill:var(--brand-primary)}
+.ist-a5-binds svg .co{fill:var(--brand-surface); stroke:var(--brand-ink); stroke-width:2}
+.ist-a5-binds svg .ln{stroke:var(--brand-line); stroke-width:3; stroke-linecap:round}
+@media (max-width:849px){.ist-vs ul.ist-a5-binds > li{display:block}}
+/* Có mấy loại: ảnh slider cùng khung 4:3 cho thẻ thẳng hàng */
+.ist-a5-types .ist-vs-sl-track figure img{display:block; width:100% !important; height:auto !important; aspect-ratio:4/3 !important; object-fit:cover}  /* ảnh A5 có aspect-ratio viết trong style= */
+/* Số trang: chỉ có dải bội số 4 (không có hàng cấu tạo) -> bớt đệm */
+.ist-vs .ist-vs-anat.ist-a5-x4{margin:12px 0 14px; padding:14px 16px}
+.ist-vs .ist-vs-anat.ist-a5-x4 .ist-vs-anat-x4{margin:0}
+/* Gia công: đoạn kết trong khung trích dẫn dưới danh sách */
+#gia-cong-sau-in .ist-vs-gcsi .ist-vs-main > div.ist-vs-quote{margin-top:12px}

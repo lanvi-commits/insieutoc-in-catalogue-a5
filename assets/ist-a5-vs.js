@@ -116,3 +116,67 @@ try{
   io.observe(ol);
 })();
 }catch(e){console.error('#ist-vs-steps-run-js',e);}
+
+/* #ist-vs-sl-js */
+try{
+/* CHANGE #ct-types-slider: nút ‹ › cho slider ảnh 6 loại catalogue (user 08/12) */
+(function(){
+  [].forEach.call(document.querySelectorAll('.ist-vs-sl'),function(sl){
+    var tr=sl.querySelector('.ist-vs-sl-track'), bs=sl.querySelectorAll('.ist-vs-sl-btn');
+    function step(){ var f=tr.querySelector('figure'); return f ? f.getBoundingClientRect().width+parseFloat(getComputedStyle(tr).columnGap||16) : tr.clientWidth; }
+    function upd(){ bs[0].disabled=tr.scrollLeft<=2; bs[1].disabled=tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-2; }
+    [].forEach.call(bs,function(b){ b.addEventListener('click',function(){ tr.scrollBy({left:step()*(+b.getAttribute('data-dir'))}); }); });
+    tr.addEventListener('scroll',upd,{passive:true});
+    if('ResizeObserver' in window) new ResizeObserver(upd).observe(tr);  /* tab ẩn → hiện: tính lại nút */
+    window.addEventListener('resize',upd); upd();
+  });
+})();
+}catch(e){console.error('#ist-vs-sl-js',e);}
+
+/* #ist-vs-msize-js */
+try{
+/* CHANGE #ct-msize: chấm vị trí cho slide 4 khổ giấy trên mobile (user 09/12) */
+(function(){
+  var tr=document.querySelector('#kich-thuoc-in-catalogue ul.ist-vs-sizes'); if(!tr) return;
+  var it=tr.children, nav=document.createElement('div'); nav.className='ist-vs-mdots';
+  [].forEach.call(it,function(li,k){ var b=document.createElement('button'); b.type='button'; b.setAttribute('aria-label','Tới khổ '+(k+1));
+    b.onclick=function(){ tr.scrollTo({left:li.offsetLeft-tr.offsetLeft-2}); }; nav.appendChild(b); });
+  tr.parentNode.insertBefore(nav,tr.nextSibling);
+  var ds=nav.children, set=function(){ var w=it[0].offsetWidth||1, max=tr.scrollWidth-tr.clientWidth,
+    k=tr.scrollLeft>=max-2?it.length-1:Math.round(tr.scrollLeft/(w+12));
+    [].forEach.call(ds,function(d,j){ d.classList.toggle('is-on',j===k); if(j===k) d.setAttribute('aria-current','true'); else d.removeAttribute('aria-current'); }); };
+  tr.addEventListener('scroll',function(){ requestAnimationFrame(set); },{passive:true}); set();
+})();
+}catch(e){console.error('#ist-vs-msize-js',e);}
+
+/* #ist-vs-pmslide-js */
+try{
+/* CHANGE #ct-paper-mslide: chấm vị trí cho slide 4 thẻ giấy trên mobile (user 09/12) */
+(function(){
+  var tr=document.querySelector('#chat-lieu-giay-in-catalogue ul.ist-vs-papers'); if(!tr) return;
+  var it=tr.children, nav=document.createElement('div'); nav.className='ist-vs-mdots';
+  [].forEach.call(it,function(li,k){ var b=document.createElement('button'); b.type='button'; b.setAttribute('aria-label','Tới loại giấy '+(k+1));
+    b.onclick=function(){ tr.scrollTo({left:li.offsetLeft-tr.offsetLeft-2}); }; nav.appendChild(b); });
+  tr.parentNode.insertBefore(nav,tr.nextSibling);
+  var ds=nav.children, set=function(){ var w=it[0].offsetWidth||1, max=tr.scrollWidth-tr.clientWidth,
+    k=tr.scrollLeft>=max-2?it.length-1:Math.round(tr.scrollLeft/(w+12));
+    [].forEach.call(ds,function(d,j){ d.classList.toggle('is-on',j===k); if(j===k) d.setAttribute('aria-current','true'); else d.removeAttribute('aria-current'); }); };
+  tr.addEventListener('scroll',function(){ requestAnimationFrame(set); },{passive:true}); set();
+})();
+}catch(e){console.error('#ist-vs-pmslide-js',e);}
+
+/* #ist-vs-cnmslide-js */
+try{
+/* CHANGE #ct-cnin-mslide: chấm vị trí cho slide 2 thẻ công nghệ in trên mobile (user 09/12) */
+(function(){
+  var tr=document.querySelector('#cong-nghe-in ul.ist-vs-vs'); if(!tr) return;
+  var it=tr.children, nav=document.createElement('div'); nav.className='ist-vs-mdots';
+  [].forEach.call(it,function(li,k){ var b=document.createElement('button'); b.type='button'; b.setAttribute('aria-label','Tới công nghệ in '+(k+1));
+    b.onclick=function(){ tr.scrollTo({left:li.offsetLeft-tr.offsetLeft-2}); }; nav.appendChild(b); });
+  tr.parentNode.insertBefore(nav,tr.nextSibling);
+  var ds=nav.children, set=function(){ var w=it[0].offsetWidth||1, max=tr.scrollWidth-tr.clientWidth,
+    k=tr.scrollLeft>=max-2?it.length-1:Math.round(tr.scrollLeft/(w+12));
+    [].forEach.call(ds,function(d,j){ d.classList.toggle('is-on',j===k); if(j===k) d.setAttribute('aria-current','true'); else d.removeAttribute('aria-current'); }); };
+  tr.addEventListener('scroll',function(){ requestAnimationFrame(set); },{passive:true}); set();
+})();
+}catch(e){console.error('#ist-vs-cnmslide-js',e);}
