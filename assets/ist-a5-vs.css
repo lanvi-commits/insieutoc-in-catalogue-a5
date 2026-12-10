@@ -718,8 +718,6 @@ html body section.ist-vs-blk .ist-vs-in .ist-mau-tabs .ist-mau-nav{margin-top:12
 .product-sub section.ist-vs li{margin-left:0}
 /* nền xanh nhạt của section xen kẽ tràn hết bề ngang màn hình (section nằm trong khung tab Mô tả) */
 .product-sub section.ist-vs-blk.ist-vs-alt{box-shadow:0 0 0 100vmax var(--brand-panel); clip-path:inset(0 -100vmax)}
-/* Ưu điểm: không có ảnh -> accordion 1 cột giữa */
-.ist-vs .ist-a5-solo{max-width:860px; margin:0 auto}
 /* Bảng giá: ghi chú dưới bảng */
 .ist-vs p.ist-a5-pb-note{margin:10px 0 0; text-align:center; color:var(--brand-muted); font-size:14px}
 /* theme tab Mô tả viết hoa chữ đầu mọi H3 và chữ trong nút -> trả về như bản In Catalogue */
