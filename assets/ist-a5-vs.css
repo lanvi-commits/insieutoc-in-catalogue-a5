@@ -728,11 +728,15 @@ html body .product-sub section.ist-vs .ist-vs-wc-cta{text-transform:none; letter
 /* Quy cách: 6 ô 1 hàng */
 @media (min-width:1200px){.ist-vs ol.ist-vs-specnav{grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media (min-width:850px) and (max-width:1199px){.ist-vs ol.ist-vs-specnav{grid-template-columns:repeat(3,minmax(0,1fr))}}  /* 1024: 6 ô 1 hàng bị cắt chữ */
-/* Cần lưu ý: 7 thẻ -> 4 + 3 (hàng dưới căn giữa) thay cho 5 + 2 */
-@media (min-width:1024px){html body section[aria-labelledby="h.joprc7tynkf5"] ul.ist-vs-checks{grid-template-columns:repeat(8,minmax(0,1fr))}
-  html body section[aria-labelledby="h.joprc7tynkf5"] ul.ist-vs-checks > li:nth-child(n){grid-column:span 2}  /* :nth-child(n) để thắng rule li:nth-child(n+4){grid-column:auto} của bản gốc */
-  html body section[aria-labelledby="h.joprc7tynkf5"] ul.ist-vs-checks > li:nth-child(5):nth-child(n){grid-column:2 / span 2}}
-/* Mẫu: ảnh cùng tỉ lệ để 4 thẻ thẳng hàng */
+/* Cần lưu ý: 7 thẻ 1 hàng trượt ngang + nút ‹ › (user 11/12 "show 1 hàng thôi, dùng slider"): 4 thẻ/khung ≥1024, 3 thẻ 768–1023;
+   ≤767 giữ dải trượt + chấm của bản gốc nên ẩn nút */
+@media (min-width:768px){html body section[aria-labelledby="h.joprc7tynkf5"] .ist-a5-chk-sl{margin-top:0}
+  html body section[aria-labelledby="h.joprc7tynkf5"] ul.ist-vs-checks.ist-vs-sl-track{grid-template-columns:none; grid-auto-flow:column; grid-auto-columns:calc((100% - 3*14px)/4); gap:14px; padding:6px 2px 10px}
+  html body section[aria-labelledby="h.joprc7tynkf5"] ul.ist-vs-checks.ist-vs-sl-track > li:nth-child(n){grid-column:auto; scroll-snap-align:start}}  /* :nth-child(n) thắng rule li:nth-child(n+4) / :last-child của bản gốc */
+@media (min-width:768px) and (max-width:1023px){html body section[aria-labelledby="h.joprc7tynkf5"] ul.ist-vs-checks.ist-vs-sl-track{grid-auto-columns:calc((100% - 2*14px)/3)}}
+@media (max-width:767px){section[aria-labelledby="h.joprc7tynkf5"] .ist-a5-chk-sl > .ist-vs-sl-nav{display:none}}
+/* Mẫu: ảnh cùng tỉ lệ để 4 thẻ thẳng hàng; 2 thẻ/hàng (user 11/12 "2 hình 1 hàng") */
+.ist-vs .ist-a5-mau .ist-mau-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .ist-a5-mau .ist-mau-card img{display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover}
 /* 6 ô quy cách: thu đệm để "Chất liệu giấy" không gãy 2 dòng */
 @media (min-width:1200px){html body section[aria-labelledby="h.mifys9n1i34u"] .ist-vs-specnav a{padding-left:12px; padding-right:10px; gap:8px; white-space:nowrap}}
