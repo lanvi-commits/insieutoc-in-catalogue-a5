@@ -142,7 +142,8 @@ try{
     var it=tr.children, n=it.length;
     function upd(){ if(!tr.clientWidth||!n) return;
       var step=it[0].getBoundingClientRect().width+(parseFloat(getComputedStyle(tr).columnGap)||0), max=tr.scrollWidth-tr.clientWidth;
-      var k=tr.scrollLeft>=max-2 ? n : Math.max(1,Math.min(n,Math.round((tr.scrollLeft+tr.clientWidth)/step)));
+      var rows=[].filter.call(it,function(x){ return x.offsetLeft===it[0].offsetLeft; }).length||1;  /* Mẫu mobile 2 thẻ chồng/cột → đếm theo thẻ */
+      var k=tr.scrollLeft>=max-2 ? n : Math.max(1,Math.min(n,Math.round((tr.scrollLeft+tr.clientWidth)/step)*rows));
       var t=k+' / '+n; if(out.textContent!==t) out.textContent=t; }
     tr.addEventListener('scroll',function(){ requestAnimationFrame(upd); },{passive:true});
     if('ResizeObserver' in window) new ResizeObserver(upd).observe(tr);
