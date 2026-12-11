@@ -818,10 +818,18 @@ html body section.ist-vs-blk .ist-vs-in #cong-nghe-in ul.ist-vs-vs .ist-vs-vs-tx
 /* Nút "Nhận báo giá nhanh" cỡ như bản In Catalogue: reset kiểu <button> của theme (line-height 2.4em, viền 1px, margin 1em, .97em) —
    rule này có trong ist-catalogue.css bản gốc nhưng vs_css_extract.py lọc mất (user 11/12 "để kích cỡ như bên trang in catalogue") */
 button:where(.ist-ct-btn, .ist-ct-calc-btn, .ist-vs-btn, .ist-vs-wc-cta){margin:0; min-height:0; padding:0; border:0; background:none; font:inherit; letter-spacing:normal; text-transform:none; line-height:inherit; text-align:inherit; vertical-align:baseline; cursor:pointer; -webkit-appearance:none; appearance:none}
-/* Công nghệ in: ảnh cao hơn + tràn sát 2 mép và đáy thẻ, không còn viền nền xanh quanh ảnh (user 11/12 "2 hình này cao xíu và không nằm trong nền màu xanh")
-   margin âm = đệm thẻ (desktop 14/16/16, ≤767 16); bo góc lấy theo thẻ (overflow:hidden) */
-html body section.ist-vs-blk #cong-nghe-in ul.ist-vs-vs > li{overflow:hidden}
-html body section.ist-vs-blk #cong-nghe-in ul.ist-vs-vs > li > .ist-vs-vs-fig{margin:0 -16px -16px; padding-top:16px}
-html body section.ist-vs-blk #cong-nghe-in ul.ist-vs-vs > li > .ist-vs-vs-fig img{aspect-ratio:5/2; border-radius:0}
-@media (max-width:767px){html body section.ist-vs-blk #cong-nghe-in ul.ist-vs-vs > li > .ist-vs-vs-fig{margin:auto -16px -16px}
-  html body section.ist-vs-blk #cong-nghe-in ul.ist-vs-vs > li > .ist-vs-vs-fig img{aspect-ratio:4/3}}
+/* Công nghệ in: ảnh ra ngoài khung nền xanh, cao hơn — CSS #ct-cnin-imgout + #ct-cnin-taller bản In Catalogue (user 11/12 "để như bên in catalogue, hình không dính vào nền xanh")
+   icon + nhãn + chữ trong .ist-vs-vs-box (nền xanh, viền, bo); ảnh ngay dưới trên nền trắng; 2 khung cao bằng nhau → 2 ảnh thẳng hàng */
+html body section.ist-vs-blk .ist-vs-in #cong-nghe-in ul.ist-vs-vs > li{display:flex; flex-direction:column; gap:12px; padding:0; border:0; border-radius:0; background:none}
+html body section.ist-vs-blk .ist-vs-in #cong-nghe-in ul.ist-vs-vs > li > .ist-vs-vs-box{flex:1 1 auto; display:flex; flex-direction:column; align-items:flex-start; margin:0; padding:20px; border:1px solid var(--brand-line); border-radius:14px; background:var(--brand-panel)}
+html body section.ist-vs-blk .ist-vs-in #cong-nghe-in ul.ist-vs-vs > li > .ist-vs-vs-box > .ist-vs-vs-txt{align-self:stretch}
+html body section.ist-vs-blk .ist-vs-in #cong-nghe-in ul.ist-vs-vs > li > .ist-vs-vs-fig{flex:none; align-self:stretch; margin:0; padding:0; border-radius:14px}
+html body section.ist-vs-blk .ist-vs-in #cong-nghe-in ul.ist-vs-vs > li > .ist-vs-vs-fig img{border-radius:14px}
+@media (min-width:850px){
+  html body section.ist-vs-blk .ist-vs-in #cong-nghe-in ul.ist-vs-vs > li > .ist-vs-vs-box{display:grid; grid-template-columns:auto minmax(0,1fr); column-gap:10px; align-items:center; align-content:start; padding:14px 16px 16px; font-size:15px; line-height:1.6}
+  html body section.ist-vs-blk .ist-vs-in #cong-nghe-in ul.ist-vs-vs > li > .ist-vs-vs-box > .ist-vs-ico{width:32px; height:32px; border-radius:9px}
+  html body section.ist-vs-blk .ist-vs-in #cong-nghe-in ul.ist-vs-vs > li > .ist-vs-vs-box > .ist-vs-ico svg{width:18px; height:18px}
+  html body section.ist-vs-blk .ist-vs-in #cong-nghe-in ul.ist-vs-vs > li > .ist-vs-vs-box > .ist-vs-vs-txt{grid-column:1 / -1; margin-top:10px; font-size:14.5px; line-height:1.55}
+  html body section.ist-vs-blk .ist-vs-in #cong-nghe-in ul.ist-vs-vs > li > .ist-vs-vs-fig img{aspect-ratio:5/2}
+}
+@media (max-width:767px){html body section.ist-vs-blk .ist-vs-in #cong-nghe-in ul.ist-vs-vs > li > .ist-vs-vs-box{padding:16px}}
