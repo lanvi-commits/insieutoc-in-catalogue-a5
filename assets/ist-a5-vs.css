@@ -106,7 +106,7 @@ section.ist-vs-blk.ist-vs-alt{background:var(--brand-panel); border-top-color:tr
 .ist-vs-pg-r{flex:2.4; background:repeating-linear-gradient(90deg,var(--brand-surface) 0 14px,#E3EEFC 14px 16px); color:var(--brand-ink); border:1px solid var(--brand-line)}
 .ist-vs-anat-x4{display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin-top:12px; font-size:13px; font-weight:600}
 .ist-vs-anat-x4 span{margin-right:4px}
-.ist-vs-anat-x4 b{display:inline-grid; place-items:center; min-width:34px; height:28px; padding:0 6px; border-radius:6px; background:var(--brand-surface); border:1px solid var(--brand-line); color:var(--brand-primary-dark)}
+.ist-vs-anat-x4 b, .ist-vs-anat-x4 ist-b{display:inline-grid; place-items:center; min-width:34px; height:28px; padding:0 6px; border-radius:6px; background:var(--brand-surface); border:1px solid var(--brand-line); color:var(--brand-primary-dark)}
 .ist-vs ul.ist-vs-sizes,.ist-vs ul.ist-vs-papers{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin:16px 0 18px; padding:0; list-style:none}
 .ist-vs ul.ist-vs-sizes > li,.ist-vs ul.ist-vs-papers > li{margin:0; padding:14px; border:1px solid var(--brand-line); border-radius:14px; font-size:14.5px; line-height:1.6}
 .ist-vs ul.ist-vs-sizes strong,.ist-vs ul.ist-vs-papers > li > div > strong:first-child{display:block; margin-bottom:4px; color:var(--brand-ink)}
@@ -130,7 +130,7 @@ section.ist-vs-blk.ist-vs-alt{background:var(--brand-panel); border-top-color:tr
 .ist-vs-time-bar{height:12px; border-radius:6px; background:var(--brand-panel); overflow:hidden}
 .ist-vs-time-bar i{display:block; height:100%; border-radius:6px; background:var(--brand-line-strong)}
 .ist-vs-time-fast .ist-vs-time-bar i{background:var(--brand-red)}
-.ist-vs-time-fast b{color:var(--brand-red-dark)}
+.ist-vs-time-fast b, .ist-vs-time-fast ist-b{color:var(--brand-red-dark)}
 .ist-vs-cta{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px 24px; padding:20px 24px; border-radius:16px; background:var(--brand-surface); border:1px solid var(--brand-line)}
 .ist-vs-cta > p{flex:1 1 420px; margin:0; font-weight:600}
 .ist-vs-cta-acts{display:flex; flex-wrap:wrap; gap:10px}
@@ -771,7 +771,7 @@ section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-split.ist-a5-rev + div.ist-vs-
 .ist-vs .ist-a5-pgbind{margin:14px 0 4px}
 .ist-vs .ist-a5-pgbind .ist-vs-time-bar i{background:var(--brand-primary)}
 .ist-vs .ist-a5-pgbind .ist-vs-time-fast .ist-vs-time-bar i{background:var(--brand-red)}
-.ist-vs .ist-a5-pgbind b{white-space:nowrap}
+.ist-vs .ist-a5-pgbind b, .ist-vs .ist-a5-pgbind ist-b{white-space:nowrap}
 /* Đóng gáy: hình kiểu gáy trong khung thẻ khổ giấy */
 .ist-vs ul.ist-a5-binds .ist-vs-sizes-v{flex-direction:column; align-items:center; justify-content:flex-end; gap:6px; height:auto; min-height:120px}
 .ist-a5-binds .ist-vs-sizes-v svg{width:108px; height:72px}
