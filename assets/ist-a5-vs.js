@@ -180,3 +180,26 @@ try{
   tr.addEventListener('scroll',function(){ requestAnimationFrame(set); },{passive:true}); set();
 })();
 }catch(e){console.error('#ist-vs-cnmslide-js',e);}
+
+/* #ist-a5-mnav-js */
+try{
+/* CHANGE #a5-mnav: mobile — nút ‹ › (đúng nút .ist-vs-sl-btn) hai bên chấm cho các slide trong Quy cách (user 11/12 "ở mobile, quy cách, các slide đều có nút bấm") */
+(function(){
+  var sec=document.querySelector('section[aria-labelledby="h.mifys9n1i34u"]'); if(!sec) return;
+  var svg=function(d){ return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="'+d+'" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>'; };
+  [].forEach.call(sec.querySelectorAll('.ist-vs-mdots'),function(dots){
+    var tr=dots.previousElementSibling; if(!tr) return;
+    var nav=document.createElement('div'); nav.className='ist-vs-sl-nav ist-a5-mnav';
+    dots.parentNode.insertBefore(nav,dots);
+    function mk(dir,lab,d){ var b=document.createElement('button'); b.type='button'; b.className='ist-vs-sl-btn'; b.setAttribute('aria-label',lab); b.innerHTML=svg(d);
+      b.addEventListener('click',function(){ var f=tr.children[0], w=f ? f.getBoundingClientRect().width+parseFloat(getComputedStyle(tr).columnGap||12) : tr.clientWidth; tr.scrollBy({left:w*dir}); });
+      return b; }
+    var pv=mk(-1,'Thẻ trước','M15 6l-6 6 6 6'), nx=mk(1,'Thẻ sau','M9 6l6 6-6 6');
+    nav.appendChild(pv); nav.appendChild(dots); nav.appendChild(nx);
+    function upd(){ pv.disabled=tr.scrollLeft<=2; nx.disabled=tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-2; }
+    tr.addEventListener('scroll',upd,{passive:true});
+    if('ResizeObserver' in window) new ResizeObserver(upd).observe(tr);  /* tab ẩn → hiện: tính lại nút */
+    upd();
+  });
+})();
+}catch(e){console.error('#ist-a5-mnav-js',e);}

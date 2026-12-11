@@ -796,3 +796,7 @@ section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-split.ist-a5-rev + div.ist-vs-
   html body section[aria-labelledby="h.msmyd6mb8rgy"] ol.ist-vs-steps.is-run-ready > li > div > strong:first-child{color:#5B6470; transition:color .35s ease-out; transition-delay:var(--d,0s)}
   html body section[aria-labelledby="h.msmyd6mb8rgy"] ol.ist-vs-steps.is-run > li > div > strong:first-child{color:var(--brand-red-dark,#C4161C)}
 }
+/* Quy cách mobile: nút ‹ › hai bên chấm (JS #ist-a5-mnav-js bọc chấm vào .ist-a5-mnav) — chỉ ≤767 như chấm (user 11/12) */
+.ist-vs .ist-vs-sl-nav.ist-a5-mnav{display:none}
+@media (max-width:767px){html body section.ist-vs-blk .ist-vs-sl-nav.ist-a5-mnav{display:flex; justify-content:center; align-items:center; gap:14px; margin:10px 0 14px}
+  html body section.ist-vs-blk .ist-a5-mnav > .ist-vs-mdots{margin:0}}
