@@ -1728,6 +1728,17 @@ html body .ist-vs :is(.ist-a5-mau-sl, .ist-a5-chk-sl) .ist-mau-dots span.is-on{w
 <style id="ist-rv-css">
 ist-b{font-weight:bolder}
 </style>
+<style id="ist-a5-mobile-order-css">
+@media (max-width:849px){
+  html body .product-main > .row.content-row > .product-info.col, html body .product-main > .row.content-row #ist-a5-hero{display:contents}
+  html body .product-main > .row.content-row > .product-info.col > *, html body .product-main > .row.content-row #ist-a5-hero > *{order:6; flex:0 0 100%; max-width:100%; box-sizing:border-box}
+  html body .product-main > .row.content-row #ist-a5-hero > h1{order:1; padding:0 15px}
+  html body .product-main > .row.content-row #ist-a5-hero > .ist-ct-lead{order:2; padding:0 15px}
+  html body .product-main > .row.content-row > .product-gallery.col{order:3}
+  html body .product-main > .row.content-row #ist-a5-hero > .ist-ct-acts{order:4; margin-top:20px; padding:0 15px}
+  html body .product-main > .row.content-row #ist-a5-hero > .row__usp{order:5; padding:0 15px}
+}
+</style>
 </head>
 
 <body class="wp-singular product-template-default single single-product postid-23998 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce woocommerce-page woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -3067,6 +3078,30 @@ html body #ist-quote-t.ist-quote-ttl{font-family:Montserrat, Tahoma, Geneva, san
 html body .ist-quote button.ist-zalo.ist-icon-btn{appearance:none;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.6;max-width:none;min-height:0px;padding-left:0px;padding-right:0px;position:static;text-align:left;text-rendering:auto;text-transform:none;transition-behavior:normal;transition-delay:0s;transition-duration:0s;transition-property:all;transition-timing-function:ease;vertical-align:baseline}
 html body .nav-sidebar li.menu-item-23954 > button.ist-navbtn-m.ist-navbtn{appearance:none;bottom:auto;left:auto;margin-left:0px;max-width:none;min-height:auto;position:static;right:auto;text-rendering:auto;top:auto;vertical-align:baseline}
 </style>
+<script id="ist-a5-auto-js">
+document.addEventListener('DOMContentLoaded',function(){ try{
+  if(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var list=[];
+  [].forEach.call(document.querySelectorAll('.ist-vs-sl'),function(sl){ var tr=sl.querySelector('.ist-vs-sl-track'); if(tr) list.push({tr:tr, box:sl, frame:!tr.querySelector('figure')}); });
+  [].forEach.call(document.querySelectorAll('.ist-vs-mdots'),function(d){ var n=d.parentNode.classList.contains('ist-a5-mnav') ? d.parentNode : d, tr=n.previousElementSibling;
+    if(tr && !tr.closest('.ist-vs-sl, .ist-dv')) list.push({tr:tr, box:tr.parentNode, frame:false}); });
+  list.forEach(function(o){
+    var tr=o.tr, hold=false, seen=false, last=0, auto=false;
+    function touch(){ if(!auto) last=Date.now(); }
+    o.box.addEventListener('mouseenter',function(){ hold=true; }); o.box.addEventListener('mouseleave',function(){ hold=false; });
+    o.box.addEventListener('focusin',function(){ hold=true; }); o.box.addEventListener('focusout',function(){ hold=false; });
+    ['pointerdown','touchstart','wheel','keydown'].forEach(function(t){ o.box.addEventListener(t,touch,{passive:true}); });
+    if('IntersectionObserver' in window) new IntersectionObserver(function(es){ seen=es[0].isIntersecting; },{threshold:.5}).observe(tr); else seen=true;
+    setInterval(function(){
+      if(hold||!seen||document.hidden||!tr.clientWidth||Date.now()-last<8000) return;
+      var max=tr.scrollWidth-tr.clientWidth; if(max<4) return;
+      var gap=parseFloat(getComputedStyle(tr).columnGap)||0, f=tr.firstElementChild;
+      auto=true; setTimeout(function(){ auto=false; },50);
+      if(tr.scrollLeft>=max-2) tr.scrollTo({left:0}); else tr.scrollBy({left:o.frame||!f ? tr.clientWidth+gap : f.getBoundingClientRect().width+gap});
+    },5000);
+  });
+}catch(e){console.error('#ist-a5-auto-js',e);} });
+</script>
 </body>
 
 </html>
