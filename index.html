@@ -1607,13 +1607,27 @@ section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-media figure.wp-caption:first-
 section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-media figure.wp-caption:nth-child(2){position:relative; z-index:1; width:74%!important; margin:-24% 0 0 auto; border:6px solid var(--brand-surface); box-shadow:0 16px 36px rgba(11,79,168,.20)}
 </style>
 <style id="ist-a5-usp-right-css">
-#ist-a5-hero .row__usp{margin:0 0 18px; padding:0}
+#ist-a5-hero .row__usp{margin:28px 0 0!important; padding:0}  /* !important: theme ép .single-product .row__usp{margin:0!important}; nút ⓘ nhô 8px → trống ~20px */
+@media (max-width:767px){ #ist-a5-hero .row__usp{margin-top:24px!important} }
 </style>
 <style id="ist-a5-csize-css">
 /* ô Kích thước cố định A5: cùng khung ô chọn (.ist-ct-calc-f select) nhưng không mũi tên — cao/cỡ chữ theo đúng các mốc của select */
 .ist-ct-calc-f .ist-a5-csize{display:flex; align-items:center; height:46px; padding:0 12px; border:1px solid var(--brand-line); border-radius:10px; background:#F7FAFD; font-size:15px; font-weight:600; color:var(--brand-ink); box-sizing:border-box}
 @media (min-width:1024px){ .ist-ct-pb-side .ist-ct-calc-f .ist-a5-csize{height:40px} }
 @media (min-width:1024px) and (max-height:800px){ .ist-ct-pb-side .ist-ct-calc-f .ist-a5-csize{height:34px; font-size:14px} }
+</style>
+<style id="ist-a5-gzoom-css">
+/* nút phóng to gallery = kiểu .ist-mau-zoom (zoom_fix.py), góc trên phải; ẩn nút tròn Flatsome góc dưới trái */
+html body .product-gallery .image-tools.bottom.left{display:none!important}
+html body .product-images > button.ist-a5-gzoom{position:absolute; top:12px; right:12px; z-index:5; display:grid; place-items:center; width:40px; height:40px; min-height:0; margin:0; padding:0; border:0; border-radius:50%; background:rgba(255,255,255,.92); box-shadow:0 4px 14px rgba(6,22,46,.22); color:#0B4FA8; cursor:zoom-in}
+html body .product-images > button.ist-a5-gzoom svg{width:20px; height:20px}
+html body .product-images > button.ist-a5-gzoom:hover{background:#1673DD; color:#FFFFFF}
+html body .product-images > button.ist-a5-gzoom:focus-visible{outline:2px solid #FFFFFF; outline-offset:2px; box-shadow:0 0 0 4px #1673DD}
+@media (max-width:767px){ html body .product-images > button.ist-a5-gzoom{top:8px; right:8px} }
+@media (prefers-reduced-motion:no-preference){ html body .product-images > button.ist-a5-gzoom{transition:background-color .2s ease-out, color .2s ease-out, transform .2s ease-out} html body .product-images > button.ist-a5-gzoom:active{transform:scale(.94)} }
+/* mục lục ngang cách đáy gallery / khối ưu điểm */
+#ist-toc{margin-top:32px}
+@media (max-width:767px){ #ist-toc{margin-top:24px} }
 </style>
 </head>
 
@@ -1883,7 +1897,8 @@ sales.insieutoc@gmail.com
                 "rightToLeft": false       }'>
     <div data-thumb="wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia-100x100.webp" data-thumb-alt="Catalogue du lịch mở trang với ảnh phong cảnh và biển" class="woocommerce-product-gallery__image slide first"><a href="wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia.webp"><img width="510" height="383" src="wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia-510x383.webp" class="wp-post-image ux-skip-lazy" alt="Catalogue du lịch mở trang với ảnh phong cảnh và biển" data-caption="Catalogue du lịch ưu tiên hình ảnh, nên cần chốt khổ dọc hay khổ ngang trước khi thiết kế." data-src="wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia.webp" data-large_image="wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia.webp" data-large_image_width="800" data-large_image_height="600" decoding="async" fetchpriority="high" srcset="wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia-510x383.webp 510w, wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia-768x576.webp 768w, wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia.webp 800w" sizes="(max-width: 510px) 100vw, 510px" /></a></div><div data-thumb="wp-content/uploads/2026/12/mau-catalogue-dau-khi-100x100.jpg" data-thumb-alt="Mẫu catalogue ngành dầu khí, bìa vàng và trang mở in ảnh giàn khoan" class="woocommerce-product-gallery__image slide"><a href="wp-content/uploads/2026/12/mau-catalogue-dau-khi.jpg"><img width="510" height="287" src="wp-content/uploads/2026/12/mau-catalogue-dau-khi-510x287.jpg" class="" alt="Mẫu catalogue ngành dầu khí, bìa vàng và trang mở in ảnh giàn khoan" data-caption="" data-src="wp-content/uploads/2026/12/mau-catalogue-dau-khi.jpg" data-large_image="wp-content/uploads/2026/12/mau-catalogue-dau-khi.jpg" data-large_image_width="800" data-large_image_height="450" decoding="async" srcset="wp-content/uploads/2026/12/mau-catalogue-dau-khi-510x287.jpg 510w, wp-content/uploads/2026/12/mau-catalogue-dau-khi-768x432.jpg 768w, wp-content/uploads/2026/12/mau-catalogue-dau-khi.jpg 800w" sizes="(max-width: 510px) 100vw, 510px" /></a></div><div data-thumb="wp-content/uploads/2026/12/mau-catalogue-do-uong-100x100.jpg" data-thumb-alt="Mẫu catalogue đồ uống Torani, bìa in chai siro và các trang ảnh ly nước" class="woocommerce-product-gallery__image slide"><a href="wp-content/uploads/2026/12/mau-catalogue-do-uong.jpg"><img width="510" height="383" src="wp-content/uploads/2026/12/mau-catalogue-do-uong-510x383.jpg" class="" alt="Mẫu catalogue đồ uống Torani, bìa in chai siro và các trang ảnh ly nước" data-caption="Catalogue dành cho những nhà hàng kinh doanh đồ uống" data-src="wp-content/uploads/2026/12/mau-catalogue-do-uong.jpg" data-large_image="wp-content/uploads/2026/12/mau-catalogue-do-uong.jpg" data-large_image_width="800" data-large_image_height="600" decoding="async" srcset="wp-content/uploads/2026/12/mau-catalogue-do-uong-510x383.jpg 510w, wp-content/uploads/2026/12/mau-catalogue-do-uong-768x576.jpg 768w, wp-content/uploads/2026/12/mau-catalogue-do-uong.jpg 800w" sizes="(max-width: 510px) 100vw, 510px" /></a></div><div data-thumb="wp-content/uploads/2026/12/mau-catalogue-ho-so-cong-ty-100x100.jpg" data-thumb-alt="Mẫu catalogue hồ sơ công ty Megadec, bìa trắng in ảnh tòa nhà kính" class="woocommerce-product-gallery__image slide"><a href="wp-content/uploads/2026/12/mau-catalogue-ho-so-cong-ty.jpg"><img width="510" height="383" src="wp-content/uploads/2026/12/mau-catalogue-ho-so-cong-ty-510x383.jpg" class="" alt="Mẫu catalogue hồ sơ công ty Megadec, bìa trắng in ảnh tòa nhà kính" data-caption="?????????????????????????????????????????????????????????????????????????????????????????" data-src="wp-content/uploads/2026/12/mau-catalogue-ho-so-cong-ty.jpg" data-large_image="wp-content/uploads/2026/12/mau-catalogue-ho-so-cong-ty.jpg" data-large_image_width="800" data-large_image_height="600" decoding="async" srcset="wp-content/uploads/2026/12/mau-catalogue-ho-so-cong-ty-510x383.jpg 510w, wp-content/uploads/2026/12/mau-catalogue-ho-so-cong-ty-768x576.jpg 768w, wp-content/uploads/2026/12/mau-catalogue-ho-so-cong-ty.jpg 800w" sizes="(max-width: 510px) 100vw, 510px" /></a></div><div data-thumb="wp-content/uploads/2026/12/mau-catalogue-noi-that-100x100.jpg" data-thumb-alt="Mẫu catalogue nội thất, hai cuốn mở trang in ảnh phòng khách tông đỏ" class="woocommerce-product-gallery__image slide"><a href="wp-content/uploads/2026/12/mau-catalogue-noi-that.jpg"><img width="510" height="471" src="wp-content/uploads/2026/12/mau-catalogue-noi-that-510x471.jpg" class="" alt="Mẫu catalogue nội thất, hai cuốn mở trang in ảnh phòng khách tông đỏ" data-caption="?????????????????????????????????????????????????????????????????????????????????????????" data-src="wp-content/uploads/2026/12/mau-catalogue-noi-that.jpg" data-large_image="wp-content/uploads/2026/12/mau-catalogue-noi-that.jpg" data-large_image_width="800" data-large_image_height="739" decoding="async" srcset="wp-content/uploads/2026/12/mau-catalogue-noi-that-510x471.jpg 510w, wp-content/uploads/2026/12/mau-catalogue-noi-that-768x709.jpg 768w, wp-content/uploads/2026/12/mau-catalogue-noi-that.jpg 800w" sizes="(max-width: 510px) 100vw, 510px" /></a></div><div data-thumb="wp-content/uploads/2026/12/mau-catalogue-du-lich-100x100.jpg" data-thumb-alt="Mẫu catalogue du lịch, nhiều trang mở in ảnh biển và phong cảnh" class="woocommerce-product-gallery__image slide"><a href="wp-content/uploads/2026/12/mau-catalogue-du-lich.jpg"><img width="510" height="258" src="wp-content/uploads/2026/12/mau-catalogue-du-lich-510x258.jpg" class="" alt="Mẫu catalogue du lịch, nhiều trang mở in ảnh biển và phong cảnh" data-caption="?????????????????????????????????????????????????????????????????????????????????????????" data-src="wp-content/uploads/2026/12/mau-catalogue-du-lich.jpg" data-large_image="wp-content/uploads/2026/12/mau-catalogue-du-lich.jpg" data-large_image_width="800" data-large_image_height="405" decoding="async" srcset="wp-content/uploads/2026/12/mau-catalogue-du-lich-510x258.jpg 510w, wp-content/uploads/2026/12/mau-catalogue-du-lich-768x389.jpg 768w, wp-content/uploads/2026/12/mau-catalogue-du-lich.jpg 800w" sizes="(max-width: 510px) 100vw, 510px" /></a></div><div data-thumb="wp-content/uploads/2026/12/mau-catalogue-spa-100x100.jpg" data-thumb-alt="Mẫu catalogue spa Surface Skin Spa, trang mở tông nâu be" class="woocommerce-product-gallery__image slide"><a href="wp-content/uploads/2026/12/mau-catalogue-spa.jpg"><img width="510" height="364" src="wp-content/uploads/2026/12/mau-catalogue-spa-510x364.jpg" class="" alt="Mẫu catalogue spa Surface Skin Spa, trang mở tông nâu be" data-caption="?????????????????????????????????????????????????????????????????????????????????????????" data-src="wp-content/uploads/2026/12/mau-catalogue-spa.jpg" data-large_image="wp-content/uploads/2026/12/mau-catalogue-spa.jpg" data-large_image_width="800" data-large_image_height="571" decoding="async" srcset="wp-content/uploads/2026/12/mau-catalogue-spa-510x364.jpg 510w, wp-content/uploads/2026/12/mau-catalogue-spa-768x548.jpg 768w, wp-content/uploads/2026/12/mau-catalogue-spa.jpg 800w" sizes="(max-width: 510px) 100vw, 510px" /></a></div>  </div>
 
-  <div class="image-tools absolute bottom left z-3">
+  <button type="button" class="ist-mau-zoom ist-a5-gzoom" onclick="istGalZoom()" aria-label="Phóng to ảnh đang xem" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L20 20M10.5 7.5v6M7.5 10.5h6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+<div class="image-tools absolute bottom left z-3">
         <a href="#product-zoom" class="zoom-button button is-outline circle icon tooltip hide-for-small" title="Phóng to">
       <i class="icon-expand" ></i>    </a>
    </div>
@@ -1925,6 +1940,10 @@ sales.insieutoc@gmail.com
 </div>
 <button type="button" class="ist-ct-more-btn" aria-expanded="false" aria-controls="ist-ct-more"><span>Xem thêm</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 </div>
+<div class="ist-ct-acts">
+<button type="button" class="ist-ct-btn ist-ct-quote" onclick="document.getElementById('tinh-gia-nhanh').scrollIntoView({behavior:'smooth',block:'start'})"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="2.5" width="16" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><rect x="7" y="5.5" width="10" height="4" rx="1" fill="currentColor"/><circle cx="8.5" cy="13" r="1.2" fill="currentColor"/><circle cx="12" cy="13" r="1.2" fill="currentColor"/><circle cx="15.5" cy="13" r="1.2" fill="currentColor"/><circle cx="8.5" cy="17" r="1.2" fill="currentColor"/><circle cx="12" cy="17" r="1.2" fill="currentColor"/><circle cx="15.5" cy="17" r="1.2" fill="currentColor"/></svg>Tính giá nhanh</button>
+<button type="button" class="ist-ct-btn ist-ct-zalo ist-ct-zalo-solid" onclick="window.open('https://zalo.me/0903796829','_blank','noopener')"><span class="ist-ct-zalo-ic"><img src="wp-content/uploads/2024/12/zalo-1.png" alt="" width="30" height="30"></span>Chat Zalo nhận báo giá<span class="ist-sr"> (mở tab mới)</span></button>
+</div>
 <div class="row row__usp">
 				    <div class="icon-box intro-box">
 				        <div class="icon-box-img"><i style="color: #079fe0;" class="far fa-check-circle fa-2x"></i></div>
@@ -1949,10 +1968,6 @@ sales.insieutoc@gmail.com
 				        <p class="icon-box-content"><strong>Giao hàng</strong><br> miễn phí từ 2&nbsp;triệu</p><span class="ist-usp-tip"><button type="button" aria-label="Chi tiết: Giao hàng miễn phí từ 2 triệu" aria-describedby="ist-usp-tip-4"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5M12 7.6v.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><span role="tooltip" id="ist-usp-tip-4">Miễn phí giao tận nơi tại TP.HCM: Tân Phú cho đơn trên 300.000đ; nội thành và cận nội thành cho đơn từ 2 triệu; huyện ngoại thành cho đơn trên 5 triệu. Đi tỉnh: miễn phí giao ra chành xe cho đơn trên 2 triệu, cước nhà xe khách thanh toán.</span></span>
 				    </div>
             	</div>
-<div class="ist-ct-acts">
-<button type="button" class="ist-ct-btn ist-ct-quote" onclick="document.getElementById('tinh-gia-nhanh').scrollIntoView({behavior:'smooth',block:'start'})"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="2.5" width="16" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><rect x="7" y="5.5" width="10" height="4" rx="1" fill="currentColor"/><circle cx="8.5" cy="13" r="1.2" fill="currentColor"/><circle cx="12" cy="13" r="1.2" fill="currentColor"/><circle cx="15.5" cy="13" r="1.2" fill="currentColor"/><circle cx="8.5" cy="17" r="1.2" fill="currentColor"/><circle cx="12" cy="17" r="1.2" fill="currentColor"/><circle cx="15.5" cy="17" r="1.2" fill="currentColor"/></svg>Tính giá nhanh</button>
-<button type="button" class="ist-ct-btn ist-ct-zalo ist-ct-zalo-solid" onclick="window.open('https://zalo.me/0903796829','_blank','noopener')"><span class="ist-ct-zalo-ic"><img src="wp-content/uploads/2024/12/zalo-1.png" alt="" width="30" height="30"></span>Chat Zalo nhận báo giá<span class="ist-sr"> (mở tab mới)</span></button>
-</div>
 </div>
 
 
@@ -2823,6 +2838,16 @@ function istCalcZalo(btn){
     var e=document.getElementById(id); if(e) e.addEventListener('change',function(){
       var m=document.querySelector('#tinh-gia-nhanh .ist-ct-calc-copied'); if(m){ m.hidden=true; m.textContent=''; } }); });
 })();
+</script>
+<script id="ist-a5-gzoom-js">
+function istGalZoom(){
+  var g=document.querySelector('.product-gallery-slider'), d=document.querySelector('.ist-mau-lb'); if(!g||!d) return;
+  var c=g.querySelector('.woocommerce-product-gallery__image.is-selected')||g.querySelector('.woocommerce-product-gallery__image'), i=c&&c.querySelector('img'); if(!i) return;
+  var a=c.querySelector('a'), im=d.querySelector('img');
+  im.src=i.getAttribute('data-large_image')||(a&&a.getAttribute('href'))||i.currentSrc||i.src; im.alt=i.alt;
+  d.querySelector('.ist-mau-lb-t').textContent=''; d.querySelector('.ist-mau-lb-d').textContent=i.alt||'';
+  if(d.showModal) d.showModal(); else d.setAttribute('open','');
+}
 </script>
 </body>
 
