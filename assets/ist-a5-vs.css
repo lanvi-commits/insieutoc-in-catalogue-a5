@@ -800,3 +800,21 @@ section[aria-labelledby="h.hz22yjcn9vn4"] .ist-vs-split.ist-a5-rev + div.ist-vs-
 .ist-vs .ist-vs-sl-nav.ist-a5-mnav{display:none}
 @media (max-width:767px){html body section.ist-vs-blk .ist-vs-sl-nav.ist-a5-mnav{display:flex; justify-content:center; align-items:center; gap:14px; margin:10px 0 14px}
   html body section.ist-vs-blk .ist-a5-mnav > .ist-vs-mdots{margin:0}}
+/* Công nghệ in: mỗi câu 1 đoạn (vs_txt trong vs_rest_fix) + mobile thẻ 88%, đệm 16px — như #ct-cnin-read bản In Catalogue (user 11/12 "tối ưu khả năng đọc") */
+html body section.ist-vs-blk .ist-vs-in #cong-nghe-in ul.ist-vs-vs > li > .ist-vs-vs-txt{align-self:stretch}
+html body section.ist-vs-blk .ist-vs-in #cong-nghe-in ul.ist-vs-vs .ist-vs-vs-txt > p.ist-vs-vs-p{margin:0 0 6px; font-size:inherit; line-height:inherit}
+html body section.ist-vs-blk .ist-vs-in #cong-nghe-in ul.ist-vs-vs .ist-vs-vs-txt > p.ist-vs-vs-p:last-child{margin-bottom:0}
+@media (max-width:767px){html body section.ist-vs-blk .ist-vs-in #cong-nghe-in ul.ist-vs-vs{grid-auto-columns:88%}
+  html body section.ist-vs-blk .ist-vs-in #cong-nghe-in ul.ist-vs-vs > li{padding:16px}
+  html body section.ist-vs-blk .ist-vs-in #cong-nghe-in ul.ist-vs-vs .ist-vs-vs-txt > p.ist-vs-vs-p{line-height:1.6}}
+/* Đóng gáy mobile: 4 thẻ thành slide như Kích thước (chấm #ist-a5-mbind-js + nút #ist-a5-mnav-js) (user 11/12 "phần đóng gáy ở mobile hiển thị dạng slide") */
+@media (max-width:767px){html body section.ist-vs-blk #a5-dong-gay ul.ist-vs-sizes.ist-a5-binds{display:grid; grid-template-columns:none; grid-auto-flow:column; grid-auto-columns:80%; gap:12px; overflow-x:auto; overscroll-behavior-x:contain; scroll-snap-type:x mandatory; scrollbar-width:none; padding:2px 2px 6px; margin-bottom:0}
+  html body section.ist-vs-blk #a5-dong-gay ul.ist-vs-sizes.ist-a5-binds::-webkit-scrollbar{display:none}
+  html body section.ist-vs-blk #a5-dong-gay ul.ist-vs-sizes.ist-a5-binds > li{display:block; scroll-snap-align:start}}
+@media (max-width:767px) and (prefers-reduced-motion:no-preference){html body section.ist-vs-blk #a5-dong-gay ul.ist-vs-sizes.ist-a5-binds{scroll-behavior:smooth}}
+/* Số đếm "x / n" giữa nút slide — như #ist-vs-sl-count-css bản In Catalogue (user 11/12 "slide chưa có số") */
+.ist-vs .ist-vs-sl-nav{align-items:center}
+.ist-vs .ist-vs-sl-nav .ist-vs-sl-n{min-width:42px; font-size:14px; font-weight:600; line-height:1; color:var(--brand-muted); text-align:center; font-variant-numeric:tabular-nums}
+/* Nút "Nhận báo giá nhanh" cỡ như bản In Catalogue: reset kiểu <button> của theme (line-height 2.4em, viền 1px, margin 1em, .97em) —
+   rule này có trong ist-catalogue.css bản gốc nhưng vs_css_extract.py lọc mất (user 11/12 "để kích cỡ như bên trang in catalogue") */
+button:where(.ist-ct-btn, .ist-ct-calc-btn, .ist-vs-btn, .ist-vs-wc-cta){margin:0; min-height:0; padding:0; border:0; background:none; font:inherit; letter-spacing:normal; text-transform:none; line-height:inherit; text-align:inherit; vertical-align:baseline; cursor:pointer; -webkit-appearance:none; appearance:none}

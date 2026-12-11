@@ -133,6 +133,24 @@ try{
 })();
 }catch(e){console.error('#ist-vs-sl-js',e);}
 
+/* #ist-vs-sl-count-js */
+try{
+/* CHANGE #ct-sl-count: số đếm "x / n" giữa nút slide — như bản In Catalogue, đếm mọi thẻ con (Mẫu/Lưu ý là li, không phải figure) (user 11/12 "slide chưa có số") */
+(function(){
+  [].forEach.call(document.querySelectorAll('.ist-vs-sl'),function(sl){
+    var tr=sl.querySelector('.ist-vs-sl-track'), out=sl.querySelector('.ist-vs-sl-n'); if(!tr||!out) return;
+    var it=tr.children, n=it.length;
+    function upd(){ if(!tr.clientWidth||!n) return;
+      var step=it[0].getBoundingClientRect().width+(parseFloat(getComputedStyle(tr).columnGap)||0), max=tr.scrollWidth-tr.clientWidth;
+      var k=tr.scrollLeft>=max-2 ? n : Math.max(1,Math.min(n,Math.round((tr.scrollLeft+tr.clientWidth)/step)));
+      var t=k+' / '+n; if(out.textContent!==t) out.textContent=t; }
+    tr.addEventListener('scroll',function(){ requestAnimationFrame(upd); },{passive:true});
+    if('ResizeObserver' in window) new ResizeObserver(upd).observe(tr);
+    window.addEventListener('resize',upd); upd();
+  });
+})();
+}catch(e){console.error('#ist-vs-sl-count-js',e);}
+
 /* #ist-vs-msize-js */
 try{
 /* CHANGE #ct-msize: chấm vị trí cho slide 4 khổ giấy trên mobile (user 09/12) */
@@ -181,13 +199,30 @@ try{
 })();
 }catch(e){console.error('#ist-vs-cnmslide-js',e);}
 
+
+/* #ist-a5-mbind-js */
+try{
+/* CHANGE #a5-mbind: chấm vị trí cho slide 4 kiểu đóng gáy trên mobile, như #ist-vs-msize-js (user 11/12 "phần đóng gáy ở mobile hiển thị dạng slide") */
+(function(){
+  var tr=document.querySelector('#a5-dong-gay ul.ist-a5-binds'); if(!tr) return;
+  var it=tr.children, nav=document.createElement('div'); nav.className='ist-vs-mdots';
+  [].forEach.call(it,function(li,k){ var b=document.createElement('button'); b.type='button'; b.setAttribute('aria-label','Tới kiểu đóng gáy '+(k+1));
+    b.onclick=function(){ tr.scrollTo({left:li.offsetLeft-tr.offsetLeft-2}); }; nav.appendChild(b); });
+  tr.parentNode.insertBefore(nav,tr.nextSibling);
+  var ds=nav.children, set=function(){ var w=it[0].offsetWidth||1, max=tr.scrollWidth-tr.clientWidth,
+    k=tr.scrollLeft>=max-2?it.length-1:Math.round(tr.scrollLeft/(w+12));
+    [].forEach.call(ds,function(d,j){ d.classList.toggle('is-on',j===k); if(j===k) d.setAttribute('aria-current','true'); else d.removeAttribute('aria-current'); }); };
+  tr.addEventListener('scroll',function(){ requestAnimationFrame(set); },{passive:true}); set();
+})();
+}catch(e){console.error('#ist-a5-mbind-js',e);}
+
 /* #ist-a5-mnav-js */
 try{
-/* CHANGE #a5-mnav: mobile — nút ‹ › (đúng nút .ist-vs-sl-btn) hai bên chấm cho các slide trong Quy cách (user 11/12 "ở mobile, quy cách, các slide đều có nút bấm") */
+/* CHANGE #a5-mnav: mobile — nút ‹ › (đúng nút .ist-vs-sl-btn) hai bên chấm cho các slide trong Quy cách (user 11/12 "ở mobile, quy cách, các slide đều có nút bấm")
+   + slide Cần lưu ý + Quy trình (user 11/12 "nút slide chưa có mũi tên 2 bên", 2 lần) */
 (function(){
-  var sec=document.querySelector('section[aria-labelledby="h.mifys9n1i34u"]'); if(!sec) return;
   var svg=function(d){ return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="'+d+'" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>'; };
-  [].forEach.call(sec.querySelectorAll('.ist-vs-mdots'),function(dots){
+  [].forEach.call(document.querySelectorAll('section[aria-labelledby="h.mifys9n1i34u"] .ist-vs-mdots, section[aria-labelledby="h.joprc7tynkf5"] .ist-vs-mdots, section[aria-labelledby="h.msmyd6mb8rgy"] .ist-vs-mdots'),function(dots){
     var tr=dots.previousElementSibling; if(!tr) return;
     var nav=document.createElement('div'); nav.className='ist-vs-sl-nav ist-a5-mnav';
     dots.parentNode.insertBefore(nav,dots);
@@ -198,7 +233,7 @@ try{
     nav.appendChild(pv); nav.appendChild(dots); nav.appendChild(nx);
     function upd(){ pv.disabled=tr.scrollLeft<=2; nx.disabled=tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-2; }
     tr.addEventListener('scroll',upd,{passive:true});
-    if('ResizeObserver' in window) new ResizeObserver(upd).observe(tr);  /* tab ẩn → hiện: tính lại nút */
+    if('ResizeObserver' in window) new ResizeObserver(function(){ upd(); tr.dispatchEvent(new Event('scroll')); }).observe(tr);  /* tab ẩn → hiện: tính lại nút + chấm (chấm tính lúc tab ẩn ra ô cuối) */
     upd();
   });
 })();
